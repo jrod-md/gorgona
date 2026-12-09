@@ -95,6 +95,88 @@ Revisada el 8 de diciembre de 2026. Es la primera ficha práctica completa y sir
 - POR VERIFICAR (visto solo en el extracto del buscador, sin abrir la página). Britannica sitúa el origen de Gamboa en la década de 1930, como sede de las operaciones de dragado. Wikipedia da 1911. Las dos fechas pueden referirse a etapas distintas del pueblo; está sin resolver.
   britannica.com/place/Gamboa
 
+## Candidatos para los pliegos 02 y 03
+
+Decisión de José (8 dic 2026): **Pliego 02 = A. Coclé** y **Pliego 03 = B. Portobelo y San Lorenzo**. C (Azuero) queda como candidato a pliego de temporada y D (Chiriquí) para más adelante. Falta elegir los lugares exactos de cada pliego y verificar sus coordenadas.
+
+Búsqueda del 8 de diciembre de 2026. La regla de cada pliego: un tema, una zona que se recorra en uno o dos fines de semana y una mezcla de lugares conocidos con otros que la gente pasa de largo. Los datos marcados CONFIRMADO salen de los extractos de búsqueda con la fuente indicada; todavía no se abrió cada página ni se verificaron coordenadas. Eso se hace con el pliego que se elija.
+
+### A. Coclé: la tierra del pinta'o
+
+- CONFIRMADO. Natá de los Caballeros se fundó el 20 de mayo de 1522. Su iglesia es Monumento Histórico Nacional por la Ley 68 de 1941. Que sea "la iglesia más antigua de América en uso" es una afirmación de segunda mano: NO USAR sin una fuente mejor.
+  laestrella.com.pa (columna "Fundación Natá 1522"); panamaamerica.com.pa (500 años de Natá)
+- CONFIRMADO. El Parque Arqueológico El Caño, en el distrito de Natá, fue una necrópolis de alrededor del 700 al 1000 d. C. Desde 2008 se han excavado allí nueve tumbas de élite con oro. El museo nuevo es un proyecto, todavía no abierto.
+  smithsonianmag.com (2024); en.wikipedia.org/wiki/El_Caño_Archaeological_Park
+- CONFIRMADO. Los procesos artesanales del sombrero pinta'o son Patrimonio Cultural Inmaterial de la UNESCO desde 2017. La Pintada es "Cuna del Sombrero Pintao" por ley, y el 19 de octubre es su día. Un museo dedicado al sombrero NO se pudo confirmar.
+  ich.unesco.org (12.COM 11.B.24); laestrella.com.pa (La Pintada)
+- CONFIRMADO, solo con guías de viaje. En El Valle de Antón están la Piedra Pintada (roca con grabados precolombinos), el Chorro El Macho y el mercado de los domingos.
+  fodors.com; wikipedia.com/wiki/El_Valle_de_Anton
+
+#### Pliego 02, propuesta de paradas (8 de diciembre de 2026)
+
+Siete paradas en el orden en que aparecen viniendo desde la capital por la Interamericana. Las coordenadas salen de OpenStreetMap, consultado el 8 de diciembre de 2026 (Nominatim y Overpass). Cada una indica el objeto de OSM para poder revisarla. No se ha medido el tiempo de recorrido: que el pliego quepa en dos fines de semana es una estimación, no un dato.
+
+| # | Parada | Tipo | Coordenadas (OSM) | Qué está confirmado | Fuente |
+|---|---|---|---|---|---|
+| 1 | Piedra Pintada, El Valle de Antón | desapercibido | 8.61372, -80.14708 (node 1282128939) | Roca con grabados precolombinos al oeste del pueblo. Solo hay guías de viaje: falta una fuente académica o de MiCultura. | fodors.com |
+| 2 | Chorro El Macho, El Valle de Antón | ícono | 8.62656, -80.13958 (way 749616111) | Cascada visitable. Horario y costo: POR VERIFICAR. | Guías de viaje; OSM |
+| 3 | Museo de Penonomé | desapercibido | 8.51956, -80.36061 (node 4727967831) | Inaugurado el 30 de abril de 1981. Guarda piezas de El Caño, Sitio Conte y Abrigo Capacho. Entrada gratis según MiCultura (2025). Horario: las fuentes no coinciden. | micultura.gob.pa, ficha "Museo de Penonomé 2025" |
+| 4 | La Pintada, cuna del sombrero pinta'o | desapercibido | 8.60111, -80.44889 (pueblo, Wikipedia) | "Cuna del Sombrero Pintao" por ley; día del pinta'o el 19 de octubre; procesos artesanales Patrimonio Inmaterial UNESCO 2017. POR VERIFICAR: el punto exacto del sello (taller, mercado o plaza). No se confirmó que exista un museo del sombrero. | laestrella.com.pa; ich.unesco.org |
+| 5 | Parque Arqueológico El Caño | desapercibido | 8.39668, -80.50149 (museo del parque, way 684602070) | Necrópolis de alrededor del 700 al 1000 d. C.; nueve tumbas de élite excavadas desde 2008. | smithsonianmag.com; Mayo y Mayo 2013 |
+| 6 | Iglesia de Santiago Apóstol, Natá | ícono | 8.33201, -80.51526 (way 398897465) | Natá se fundó el 20 de mayo de 1522. La iglesia es Monumento Histórico Nacional por la Ley 68 de 1941. MiCultura evalúa su conservación (2026). | laestrella.com.pa; panamaamerica.com.pa |
+| 7 | Museo de la Sal y el Azúcar (Stella Sierra), Aguadulce | desapercibido | 8.24099, -80.53983 (way 625669055) | Museo regional frente a la plaza, creado el 26 de junio de 1998. Las salinas (albinas) del distrito están cerca. Horario de 2020: POR VERIFICAR. | laestrella.com.pa; lonelyplanet.com |
+
+Quedan fuera, con su razón:
+- **Sitio Conte.** Es tierra privada de la familia Conte y hoy se cultiva; no consta que se pueda visitar (en.wikipedia.org/wiki/Sitio_Conte). Su historia se cuenta desde el museo de Penonomé y El Caño.
+- **Capilla San Juan de Dios, Natá** (museo; OSM node 12128217286, 8.33439, -80.51586). Se fecha en 1670, con una sola fuente periodística. Podría ser un sello suelto o un extra de la parada 6.
+- **Parque Nacional Omar Torrijos, El Copé.** Hace falta vehículo 4x4 para entrar y se sale de la línea. Queda como candidato a sello suelto.
+- **Salinas de Aguadulce.** No se encontró un punto público concreto en OSM; se cuentan desde la parada 7.
+
+### B. Portobelo y San Lorenzo: el Caribe de los fuertes
+
+- CONFIRMADO. Las fortificaciones de Portobelo y San Lorenzo son Patrimonio Mundial desde 1980 y están en la Lista en Peligro desde 2012. La restauración del Castillo de San Lorenzo terminó. Las obras en San Jerónimo, San Fernando y Santiago estaban programadas para empezar en 2024.
+  whc.unesco.org (decisión del Comité, 2024)
+- CONFIRMADO. La Iglesia de San Felipe (1814) guarda el Cristo Negro. Es Monumento Histórico Nacional por la Ley 56 de 1928, y su fiesta es el 21 de octubre. La Real Aduana está frente al parque central.
+  wikipedia.com/wiki/Iglesia_de_San_Felipe; laestrella.com.pa; panamaamerica.com.pa
+- CONFIRMADO. Las expresiones rituales y festivas de la cultura congo son Patrimonio Inmaterial de la UNESCO desde 2018, con la mayor parte de sus portadores en la provincia de Colón. Es una tradición viva: cualquier estampilla sobre ella se hace con las comunidades, no sobre ellas.
+  ich.unesco.org (13.COM 10.b.28)
+- Conexión con el Pliego 01: el río Chagres pasa por Gamboa y desemboca en San Lorenzo.
+
+#### Pliego 03, propuesta de paradas (8 de diciembre de 2026)
+
+Ocho paradas en dos tramos que se separan en la ciudad de Colón: al oeste por las esclusas hasta la boca del Chagres, y al este por la costa hasta Portobelo y Nombre de Dios. Las coordenadas salen de OpenStreetMap (Overpass), consultado el 8 de diciembre de 2026. Que el pliego quepa en dos fines de semana, uno por tramo, es una estimación.
+
+| # | Parada | Tipo | Coordenadas (OSM) | Qué está confirmado | Fuente |
+|---|---|---|---|---|---|
+| 1 | Centro de Visitantes de Agua Clara (esclusas de Gatún) | ícono | 9.26486, -79.90954 (node 4593152300) | Centro de la ACP abierto todos los días; boletos en visitcanaldepanama.com. El horario cambia según la fuente (el sitio oficial dice de 8:30 a 4:30). | visitcanaldepanama.com |
+| 2 | Castillo de San Lorenzo, boca del Chagres | ícono | 9.32282, -80.00219 (relation 2733011) | Patrimonio Mundial desde 1980. La primera fase de su restauración terminó en marzo de 2023. Hay un centro de visitantes en obra a unos 8 km, previsto para 2025: no se sabe si abrió. | whc.unesco.org; laestrella.com.pa; panamaamerica.com.pa |
+| 3 | Fuerte Santiago, Portobelo | desapercibido | 9.55316, -79.65954 (relation 10264490) | Fuerte que se encuentra al entrar al pueblo por el oeste; se construyó después del ataque de Vernon de 1739. Solo con guías de viaje. | frommers.com |
+| 4 | Real Aduana de Portobelo | desapercibido | 9.55401, -79.65582 (way 670927177) | Frente al parque central; guardaba el oro y la plata antes de enviarlos a España. Museo de martes a domingo, de 8:00 a 4:00, gratis según una nota de 2024. | panamaamerica.com.pa (2024) |
+| 5 | Fuerte San Jerónimo, Portobelo | ícono | 9.55501, -79.65541 (relation 10264491) | Tiene una intervención de emergencia para consolidar la estructura (9.5 millones de balboas). POR VERIFICAR: si se puede visitar durante la obra. | laestrella.com.pa; prensa.com |
+| 6 | Iglesia de San Felipe y el Cristo Negro | ícono | 9.55410, -79.65466 (way 604025451) | Iglesia de 1814; Monumento Histórico Nacional por la Ley 56 de 1928; fiesta del Cristo Negro el 21 de octubre. | wikipedia; laestrella.com.pa |
+| 7 | Fuerte San Fernando, se llega en lancha | desapercibido | 9.56106, -79.66494 (relation 10264509) | Al otro lado de la bahía; el contrato de conservación se activó en enero de 2025. POR VERIFICAR: si está abierto y si hay lancha regular. | prensa.com; frommers.com |
+| 8 | Nombre de Dios | desapercibido | 9.58211, -79.46889 (pueblo, node 3440126328) | Fue la terminal caribeña de la plata hasta que Drake la destruyó en 1596; Portobelo la reemplazó en 1597. POR VERIFICAR: el punto exacto del sello, porque los restos coloniales están perdidos en el monte. | en.wikipedia.org/wiki/Nombre_de_Dios,_Colón; revistas.up.ac.pa |
+
+La cultura congo no lleva sello propio en esta propuesta. Es una tradición viva, y una estampilla sobre ella tendría que hacerse con sus portadores. Se puede contar en el texto de las paradas de Portobelo.
+
+### C. Azuero: pliego de temporada
+
+- CONFIRMADO. El primer grito de independencia fue en La Villa de Los Santos el 10 de noviembre de 1821. El Museo de la Nacionalidad, en la casa del cabildo, se inauguró el 10 de noviembre de 1974.
+  micultura.gob.pa (ficha del museo, 2025)
+- CONFIRMADO. La Iglesia de San Atanasio está afectada por un sismo. En noviembre de 2026 se anunció su desmontaje y reconstrucción, en 370 días. Su sello tendría que esperar o marcarse "en obras".
+  panamaamerica.com.pa (10 de noviembre de 2026)
+- CONFIRMADO. El Festival de la Mejorana de Guararé gira en torno al 24 de septiembre; su duración cambia cada año (en 2024 fue del 21 al 30). No hay fechas de 2026 confirmadas.
+  tvn-2.com; laestrella.com.pa
+- POR VERIFICAR. Cerámica de La Arena (Chitré), iglesia de Parita y Las Tablas: no se buscaron todavía.
+
+### D. Tierras altas de Chiriquí (más adelante)
+
+- CONFIRMADO. Sitio Barriles, cerca de Volcán, se ocupó entre el 300 y el 900 d. C. aproximadamente. Es propiedad privada y la mayoría de sus estatuas están en el Museo de Antropología de la capital.
+  en.wikipedia.org/wiki/Barriles; telemetro.com (2017)
+- POR VERIFICAR. El acceso al Sendero Los Quetzales estaba restringido en 2023 por daños de huracanes, según MiAmbiente; no se sabe si sigue así. La Amistad (Las Nubes) se visita desde Cerro Punta.
+  tourismpanama.com; miambiente.gob.pa
+- La distancia desde la capital probablemente pide más de un fin de semana. No está verificada.
+
 ## Pendiente de verificar
 
 | Pregunta | Estado |

@@ -19,7 +19,13 @@ Versiones: con fondo crema (`gorgona_wordmark.svg`) y transparente (`gorgona_wor
 
 ## Ícono (`assets/logo/gorgona_icono.svg`)
 
-Es una estampilla cuadrada con perforación, en crema, sobre fondo azul liso de lado a lado. Tiene un marco rojo fino y, adentro, un grabado azul: una iglesia colonial con su campanario, semi inundada (el agua corta las puertas y hay un reflejo partido), con un árbol Panamá a la izquierda y un cuipo a la derecha, ambos con la base bajo el agua, y monte de fondo.
+**Versión actual (8 de diciembre de 2026).** El ícono pasó a ser la estampilla 01 del pliego, Gorgona a color (`assets/estampillas/01_gorgona.svg`), centrada sobre el mismo fondo azul marino `#1F2C52`. El papel es blanco, con cielo y agua en azules, copas en verde hoja y el grabado en azul marino. Mantiene la perforación (paso de 47.2 px y radio de 14.6 px), el marco rojo y el tamaño de la versión anterior, unos 65% de ancho por 69% de alto del lienzo de 1024. Así el dentado queda dentro de la zona segura. El cambio lo decidió José para que el ícono coincida con la interfaz "Álbum Panamá", que no usa crema.
+
+Prueba de escala: a 60 px se lee como estampilla con agua y dos árboles; la iglesia se pierde. A 29 px queda solo la estampilla.
+
+### Versión anterior (7 de diciembre de 2026)
+
+Una estampilla cuadrada con perforación, en crema, sobre fondo azul liso de lado a lado. Tiene un marco rojo fino y, adentro, un grabado azul: una iglesia colonial con su campanario, semi inundada (el agua corta las puertas y hay un reflejo partido), con un árbol Panamá a la izquierda y un cuipo a la derecha, ambos con la base bajo el agua, y monte de fondo.
 
 Retoques aplicados:
 
@@ -37,7 +43,7 @@ Limitaciones conocidas:
 - El cuipo todavía tiene algo de baobab. Viene del dibujo original; si se quiere corregir, hay que redibujarlo.
 - Esa iglesia no es la de Gorgona; es una iglesia colonial genérica inventada por el generador. Para ser fiel, habría que buscar fotos de archivo del pueblo.
 
-`gorgona_estampilla.svg` es la misma estampilla sin fondo, para usar dentro de la app o como sticker.
+`gorgona_estampilla.svg` es esa estampilla crema sin fondo. Queda como archivo de la identidad original; dentro de la app se usa la estampilla 01 a color.
 
 ## Paleta
 
@@ -45,7 +51,7 @@ Limitaciones conocidas:
 |---|---|---|
 | Azul tinta | `#1F2C52` | línea de grabado, texto, fondos oscuros |
 | Rojo bandera | `#A33B3B` | sombra del wordmark, marcos, una nota de acento |
-| Crema papel | `#F2E8D5` | fondo principal de la interfaz |
+| Crema papel | `#F2E8D5` | solo en `gorgona_wordmark.svg` y en la versión anterior del ícono; la interfaz no lo usa (ver "Álbum Panamá") |
 | Violeta matasellos | `#5B3F8C` | solo para el matasellos (propuesta) |
 | Tintes acuarela (propuesta) | salvia, azul agua deslavado, ocre claro | solo dentro de las ilustraciones de estampillas |
 
