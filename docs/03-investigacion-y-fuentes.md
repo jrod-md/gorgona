@@ -78,6 +78,23 @@ Coordenadas verificadas el 7 de diciembre de 2026 para el concept web:
 - **Plaza de Francia y Las Bóvedas** — CONFIRMADO (`8.9497, -79.5320`). (mapcarta.com)
 - **Torre de la Catedral de Panamá Viejo** — CONFIRMADO (`9.00693, -79.48515`). (mapcarta.com)
 
+## Ficha del Puente de Gamboa (modelo de página de lugar)
+
+Revisada el 8 de diciembre de 2026. Es la primera ficha práctica completa y sirve de modelo para las demás: cada dato lleva su fuente, y lo que no se pudo confirmar queda marcado.
+
+- CONFIRMADO. El puente original sobre el río Chagres es de 1908, de una sola vía y con un límite de 10 toneladas.
+  pancanal.com/canal-inaugura-nuevo-puente-de-gamboa/ (Autoridad del Canal de Panamá, 11 oct 2018)
+- CONFIRMADO. El puente nuevo, de concreto reforzado y 278 m, se inauguró el 11 de octubre de 2018, en paralelo al original. Tiene dos carriles de 3.65 m, uno por sentido, y una acera peatonal de 1 m.
+  pancanal.com/canal-inaugura-nuevo-puente-de-gamboa/; pancanal.com/gamboa-tendra-un-nuevo-puente/ (ACP, 5 sep 2016, para los carriles y la acera)
+- CONFIRMADO. El puente viejo, de hierro y madera, fue durante casi toda su historia el único acceso por carretera a Gamboa, y sigue en pie.
+  en.wikipedia.org/wiki/Gamboa,_Panama (consultada el 8 dic 2026)
+- CONFIRMADO, con una sola fuente. Gamboa está en el corregimiento de Cristóbal, provincia de Colón, en una curva del Chagres justo donde alimenta al lago Gatún. El pueblo actual se construyó en 1911, durante la construcción del Canal, para alojar a sus empleados.
+  en.wikipedia.org/wiki/Gamboa,_Panama
+- CONFIRMADO. Desde los muelles de Gamboa salen lanchas hacia las instalaciones del Smithsonian en la isla Barro Colorado. El Camino del Oleoducto (Pipeline Road) se considera una de las mejores caminatas para ver aves en Panamá.
+  en.wikipedia.org/wiki/Gamboa,_Panama
+- POR VERIFICAR (visto solo en el extracto del buscador, sin abrir la página). Britannica sitúa el origen de Gamboa en la década de 1930, como sede de las operaciones de dragado. Wikipedia da 1911. Las dos fechas pueden referirse a etapas distintas del pueblo; está sin resolver.
+  britannica.com/place/Gamboa
+
 ## Pendiente de verificar
 
 | Pregunta | Estado |
@@ -85,4 +102,8 @@ Coordenadas verificadas el 7 de diciembre de 2026 para el concept web:
 | Fotos de archivo de la iglesia real de Gorgona | POR VERIFICAR |
 | Lista inicial de lugares y series de sellos (con coordenadas) | RESUELTO (8 sitios iniciales verificados arriba) |
 | Reglas de visita de cada comarca para turistas | POR VERIFICAR |
+| Gamboa: provincia de Colón según Wikipedia; falta una segunda fuente (por ejemplo, la división político-administrativa oficial) | POR VERIFICAR |
+| Gamboa: bus Albrook – Summit – Gamboa de MiBus (frecuencia y tarifa); solo aparece en Moovit vía resumen de búsqueda | POR VERIFICAR |
+| Gamboa: si el puente viejo está abierto hoy a peatones o vehículos | POR VERIFICAR (ninguna fuente lo dice) |
+| Gamboa: si hay cobro o horario para visitar el puente | POR VERIFICAR |
 | Si el GPS del navegador alcanza la precisión necesaria para el concept web | POR VERIFICAR (en demo web se simula llegada/QR y se deja Geolocation API como modo opcional sobre HTTPS) |
