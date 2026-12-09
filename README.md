@@ -67,7 +67,7 @@ Todo eso vive en [docs/03 · Investigación y fuentes](docs/03-investigacion-y-f
 
 <table>
   <tr>
-    <td width="200" valign="top"><img src="assets/logo/gorgona_icono_1024.png" width="180" alt="Ícono de Gorgona: la estampilla de Gorgona a color, una iglesia semi inundada entre dos árboles, sobre fondo azul marino"></td>
+    <td width="200" valign="top"><img src="assets/readme/icono.png" width="180" alt="Ícono de Gorgona: la estampilla de Gorgona a color, una iglesia semi inundada entre dos árboles, sobre fondo azul marino"></td>
     <td valign="top">
       <b>El nombre.</b> Gorgona fue un pueblo de la ruta transístmica que quedó bajo el lago Gatún cuando se construyó el Canal. La marca parte de ahí: los lugares que el mapa olvidó, esperando a que alguien vuelva a buscarlos.<br><br>
       <b>El ícono</b> es la estampilla 01 del pliego, la iglesia semi inundada de Gorgona, centrada sobre azul marino para que la máscara de iOS o Android no corte el dentado.<br><br>
