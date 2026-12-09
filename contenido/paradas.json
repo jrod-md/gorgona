@@ -127,6 +127,35 @@
       "ultima_verificacion": null,
       "verificado_por": "",
       "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
+      "transporte_publico": {
+        "opciones": [
+          {
+            "modo": "metrobus",
+            "ruta": "C790",
+            "nombre_oficial": "Albrook-Paraiso-Parque Summit-Gamboa",
+            "subir_en": "Albrook",
+            "bajar_en": null,
+            "indicacion": {
+              "es": "Albrook es la terminal de la Línea 1 del Metro, junto a la Terminal Nacional de Autobuses.",
+              "en": "Albrook is the Line 1 Metro terminus, next to the National Bus Terminal."
+            }
+          }
+        ],
+        "fuentes": [
+          {
+            "titulo": "MiBus, Red de Rutas (rutas complementarias)",
+            "url": "https://www.mibus.com.pa/red-de-rutas/",
+            "consultado": "2026-12-09"
+          },
+          {
+            "titulo": "Metro de Panamá, Línea 1 (estaciones de transferencia: Albrook, 5 de Mayo y otras)",
+            "url": "https://elmetrodepanama.com/linea-1/",
+            "consultado": "2026-12-09"
+          }
+        ],
+        "ultima_verificacion": "2026-12-09",
+        "notas": "Contrastado en Google Maps el 2026-12-09. Pendiente: parada de bajada con fuente oficial."
+      },
       "arte": {
         "archivo": "assets/estampillas/03_gamboa.png",
         "tipo": "provisional-ia",
@@ -178,6 +207,35 @@
       "ultima_verificacion": null,
       "verificado_por": "",
       "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
+      "transporte_publico": {
+        "opciones": [
+          {
+            "modo": "metrobus",
+            "ruta": "C810",
+            "nombre_oficial": "Albrook (ida) · Miraflores (retorno)",
+            "subir_en": "Albrook",
+            "bajar_en": null,
+            "indicacion": {
+              "es": "Albrook es la terminal de la Línea 1 del Metro, junto a la Terminal Nacional de Autobuses.",
+              "en": "Albrook is the Line 1 Metro terminus, next to the National Bus Terminal."
+            }
+          }
+        ],
+        "fuentes": [
+          {
+            "titulo": "MiBus, Red de Rutas (rutas complementarias)",
+            "url": "https://www.mibus.com.pa/red-de-rutas/",
+            "consultado": "2026-12-09"
+          },
+          {
+            "titulo": "Metro de Panamá, Línea 1 (estaciones de transferencia: Albrook, 5 de Mayo y otras)",
+            "url": "https://elmetrodepanama.com/linea-1/",
+            "consultado": "2026-12-09"
+          }
+        ],
+        "ultima_verificacion": "2026-12-09",
+        "notas": "MiBus lista la ruta como C810 Albrook (ida) y C810 Miraflores (retorno). Contrastado en Google Maps el 2026-12-09. Pendiente: parada de bajada con fuente oficial."
+      },
       "arte": {
         "archivo": "assets/estampillas/04_miraflores.png",
         "tipo": "provisional-ia",
@@ -229,6 +287,35 @@
       "ultima_verificacion": null,
       "verificado_por": "",
       "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
+      "transporte_publico": {
+        "opciones": [
+          {
+            "modo": "metro",
+            "ruta": "Línea 1",
+            "nombre_oficial": null,
+            "subir_en": null,
+            "bajar_en": "5 de Mayo",
+            "indicacion": {
+              "es": "Desde la estación se sigue a pie hacia el Casco Antiguo.",
+              "en": "From the station, continue on foot to the Old Quarter."
+            }
+          }
+        ],
+        "fuentes": [
+          {
+            "titulo": "Metro de Panamá, Línea 1 (estaciones de transferencia: Albrook, 5 de Mayo y otras)",
+            "url": "https://elmetrodepanama.com/linea-1/",
+            "consultado": "2026-12-09"
+          },
+          {
+            "titulo": "Wikipedia (no oficial), 5 de Mayo metro station",
+            "url": "https://en.wikipedia.org/wiki/5_de_Mayo_metro_station",
+            "consultado": "2026-12-09"
+          }
+        ],
+        "ultima_verificacion": "2026-12-09",
+        "notas": "Que 5 de Mayo es la estación más cercana al Casco Antiguo lo dice Wikipedia, no el Metro. Contrastado en Google Maps el 2026-12-09: unos 1.5 km a pie hasta la Plaza de la Independencia. Pendiente confirmar con una fuente oficial."
+      },
       "arte": {
         "archivo": "assets/estampillas/05_plaza_independencia.png",
         "tipo": "provisional-ia",
@@ -280,6 +367,35 @@
       "ultima_verificacion": null,
       "verificado_por": "",
       "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
+      "transporte_publico": {
+        "opciones": [
+          {
+            "modo": "metro",
+            "ruta": "Línea 1",
+            "nombre_oficial": null,
+            "subir_en": null,
+            "bajar_en": "5 de Mayo",
+            "indicacion": {
+              "es": "Desde la estación se sigue a pie hacia el Casco Antiguo.",
+              "en": "From the station, continue on foot to the Old Quarter."
+            }
+          }
+        ],
+        "fuentes": [
+          {
+            "titulo": "Metro de Panamá, Línea 1 (estaciones de transferencia: Albrook, 5 de Mayo y otras)",
+            "url": "https://elmetrodepanama.com/linea-1/",
+            "consultado": "2026-12-09"
+          },
+          {
+            "titulo": "Wikipedia (no oficial), 5 de Mayo metro station",
+            "url": "https://en.wikipedia.org/wiki/5_de_Mayo_metro_station",
+            "consultado": "2026-12-09"
+          }
+        ],
+        "ultima_verificacion": "2026-12-09",
+        "notas": "Que 5 de Mayo es la estación más cercana al Casco Antiguo lo dice Wikipedia, no el Metro. Contrastado en Google Maps el 2026-12-09: unos 1.5 km a pie hasta la Plaza de la Independencia. Pendiente confirmar con una fuente oficial."
+      },
       "arte": {
         "archivo": "assets/estampillas/06_arco_chato.png",
         "tipo": "provisional-ia",
@@ -331,6 +447,35 @@
       "ultima_verificacion": null,
       "verificado_por": "",
       "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
+      "transporte_publico": {
+        "opciones": [
+          {
+            "modo": "metro",
+            "ruta": "Línea 1",
+            "nombre_oficial": null,
+            "subir_en": null,
+            "bajar_en": "5 de Mayo",
+            "indicacion": {
+              "es": "Desde la estación se sigue a pie hacia el Casco Antiguo.",
+              "en": "From the station, continue on foot to the Old Quarter."
+            }
+          }
+        ],
+        "fuentes": [
+          {
+            "titulo": "Metro de Panamá, Línea 1 (estaciones de transferencia: Albrook, 5 de Mayo y otras)",
+            "url": "https://elmetrodepanama.com/linea-1/",
+            "consultado": "2026-12-09"
+          },
+          {
+            "titulo": "Wikipedia (no oficial), 5 de Mayo metro station",
+            "url": "https://en.wikipedia.org/wiki/5_de_Mayo_metro_station",
+            "consultado": "2026-12-09"
+          }
+        ],
+        "ultima_verificacion": "2026-12-09",
+        "notas": "Que 5 de Mayo es la estación más cercana al Casco Antiguo lo dice Wikipedia, no el Metro. Contrastado en Google Maps el 2026-12-09: unos 1.5 km a pie hasta la Plaza de la Independencia. Pendiente confirmar con una fuente oficial."
+      },
       "arte": {
         "archivo": "assets/estampillas/07_bovedas.png",
         "tipo": "provisional-ia",
@@ -382,6 +527,54 @@
       "ultima_verificacion": null,
       "verificado_por": "",
       "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
+      "transporte_publico": {
+        "opciones": [
+          {
+            "modo": "metrobus",
+            "ruta": "C642",
+            "nombre_oficial": "ZP 5 de Mayo-Vía Israel-Panama Viejo-El Balboa",
+            "subir_en": "Zona paga 5 de Mayo",
+            "bajar_en": null,
+            "indicacion": null
+          },
+          {
+            "modo": "metrobus",
+            "ruta": "C640",
+            "nombre_oficial": "Albrook-Cinta Costera-Panama Viejo-El Balboa",
+            "subir_en": "Albrook",
+            "bajar_en": null,
+            "indicacion": {
+              "es": "Albrook es la terminal de la Línea 1 del Metro, junto a la Terminal Nacional de Autobuses.",
+              "en": "Albrook is the Line 1 Metro terminus, next to the National Bus Terminal."
+            }
+          },
+          {
+            "modo": "metrobus",
+            "ruta": "C641",
+            "nombre_oficial": "Albrook-Directo Cincuentenario-Panama Viejo-El Balboa",
+            "subir_en": "Albrook",
+            "bajar_en": null,
+            "indicacion": {
+              "es": "Albrook es la terminal de la Línea 1 del Metro, junto a la Terminal Nacional de Autobuses.",
+              "en": "Albrook is the Line 1 Metro terminus, next to the National Bus Terminal."
+            }
+          }
+        ],
+        "fuentes": [
+          {
+            "titulo": "MiBus, Red de Rutas (rutas complementarias)",
+            "url": "https://www.mibus.com.pa/red-de-rutas/",
+            "consultado": "2026-12-09"
+          },
+          {
+            "titulo": "Metro de Panamá, Línea 1 (estaciones de transferencia: Albrook, 5 de Mayo y otras)",
+            "url": "https://elmetrodepanama.com/linea-1/",
+            "consultado": "2026-12-09"
+          }
+        ],
+        "ultima_verificacion": "2026-12-09",
+        "notas": "MiBus no publica en esa página la parada exacta de bajada; el sitio es extenso y depende de la entrada. Contrastado en Google Maps el 2026-12-09, que propone C640 y C642. Pendiente: parada de bajada con fuente oficial."
+      },
       "arte": {
         "archivo": "assets/estampillas/08_panama_viejo.png",
         "tipo": "provisional-ia",
@@ -767,6 +960,54 @@
       "ultima_verificacion": "2026-12-09",
       "verificado_por": "Investigación de escritorio (fuentes UNESCO), sin visita de campo",
       "notas": "Coordenadas: punto de referencia del componente publicado por UNESCO, no necesariamente la entrada para visitantes. Estado de visita: pendiente de confirmar con una fuente oficial vigente. Las fechas 1519 y 1671 vienen de prensa; falta confirmarlas con el Patronato Panamá Viejo, cuyo sitio no pude consultar.",
+      "transporte_publico": {
+        "opciones": [
+          {
+            "modo": "metrobus",
+            "ruta": "C642",
+            "nombre_oficial": "ZP 5 de Mayo-Vía Israel-Panama Viejo-El Balboa",
+            "subir_en": "Zona paga 5 de Mayo",
+            "bajar_en": null,
+            "indicacion": null
+          },
+          {
+            "modo": "metrobus",
+            "ruta": "C640",
+            "nombre_oficial": "Albrook-Cinta Costera-Panama Viejo-El Balboa",
+            "subir_en": "Albrook",
+            "bajar_en": null,
+            "indicacion": {
+              "es": "Albrook es la terminal de la Línea 1 del Metro, junto a la Terminal Nacional de Autobuses.",
+              "en": "Albrook is the Line 1 Metro terminus, next to the National Bus Terminal."
+            }
+          },
+          {
+            "modo": "metrobus",
+            "ruta": "C641",
+            "nombre_oficial": "Albrook-Directo Cincuentenario-Panama Viejo-El Balboa",
+            "subir_en": "Albrook",
+            "bajar_en": null,
+            "indicacion": {
+              "es": "Albrook es la terminal de la Línea 1 del Metro, junto a la Terminal Nacional de Autobuses.",
+              "en": "Albrook is the Line 1 Metro terminus, next to the National Bus Terminal."
+            }
+          }
+        ],
+        "fuentes": [
+          {
+            "titulo": "MiBus, Red de Rutas (rutas complementarias)",
+            "url": "https://www.mibus.com.pa/red-de-rutas/",
+            "consultado": "2026-12-09"
+          },
+          {
+            "titulo": "Metro de Panamá, Línea 1 (estaciones de transferencia: Albrook, 5 de Mayo y otras)",
+            "url": "https://elmetrodepanama.com/linea-1/",
+            "consultado": "2026-12-09"
+          }
+        ],
+        "ultima_verificacion": "2026-12-09",
+        "notas": "MiBus no publica en esa página la parada exacta de bajada; el sitio es extenso y depende de la entrada. Contrastado en Google Maps el 2026-12-09, que propone C640 y C642. Pendiente: parada de bajada con fuente oficial."
+      },
       "arte": {
         "archivo": "",
         "tipo": "",
@@ -847,6 +1088,35 @@
       "ultima_verificacion": "2026-12-09",
       "verificado_por": "Investigación de escritorio (fuentes UNESCO), sin visita de campo",
       "notas": "Coordenadas: punto de referencia del componente publicado por UNESCO, no necesariamente la entrada para visitantes. Estado de visita: pendiente de confirmar con una fuente oficial vigente. El año 1673 viene de prensa; falta una fuente oficial panameña (Oficina del Casco Antiguo o MiCultura).",
+      "transporte_publico": {
+        "opciones": [
+          {
+            "modo": "metro",
+            "ruta": "Línea 1",
+            "nombre_oficial": null,
+            "subir_en": null,
+            "bajar_en": "5 de Mayo",
+            "indicacion": {
+              "es": "Desde la estación se sigue a pie hacia el Casco Antiguo.",
+              "en": "From the station, continue on foot to the Old Quarter."
+            }
+          }
+        ],
+        "fuentes": [
+          {
+            "titulo": "Metro de Panamá, Línea 1 (estaciones de transferencia: Albrook, 5 de Mayo y otras)",
+            "url": "https://elmetrodepanama.com/linea-1/",
+            "consultado": "2026-12-09"
+          },
+          {
+            "titulo": "Wikipedia (no oficial), 5 de Mayo metro station",
+            "url": "https://en.wikipedia.org/wiki/5_de_Mayo_metro_station",
+            "consultado": "2026-12-09"
+          }
+        ],
+        "ultima_verificacion": "2026-12-09",
+        "notas": "Que 5 de Mayo es la estación más cercana al Casco Antiguo lo dice Wikipedia, no el Metro. Contrastado en Google Maps el 2026-12-09: unos 1.5 km a pie hasta la Plaza de la Independencia. Pendiente confirmar con una fuente oficial."
+      },
       "arte": {
         "archivo": "",
         "tipo": "",

@@ -325,6 +325,8 @@ button { font: inherit; cursor: pointer; }
 .ficha dd { margin: 6px 0 0; font-size: 16px; line-height: 1.45; overflow-wrap: anywhere; }
 .ficha dd.fuente-dato { margin-top: 4px; font-size: 12px; line-height: 1.4; color: var(--texto-2); }
 .ficha dd.notas { font-size: 14px; color: var(--texto-2); }
+.transporte { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.transporte .ruta-oficial { font-size: 14px; color: var(--texto-2); }
 
 .vecinas {
   margin-top: 34px;
@@ -535,7 +537,119 @@ button { font: inherit; cursor: pointer; }
 }
 .nav-sellar[aria-disabled='true'] { cursor: default; }
 
+/* ---------- Mapa (esquema) ---------- */
+.mapa-cabeza {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 20px 0;
+}
+.mapa-cabeza h1 {
+  margin: 0;
+  font-size: 50px;
+  line-height: 0.9;
+  font-weight: 800;
+  font-stretch: 76%;
+  letter-spacing: -0.02em;
+  text-shadow: 3px 3px 0 rgba(29, 95, 166, 0.3);
+}
+.esquema {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--texto-2);
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: var(--superficie);
+  white-space: nowrap;
+}
+.filtros { display: flex; flex-wrap: wrap; gap: 8px; padding: 16px 20px 0; }
+.chip-filtro {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 2px solid var(--serie);
+  background: #FFFFFF;
+  color: var(--serie);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.chip-filtro[aria-pressed='true'] { background: var(--serie); color: #FFFFFF; }
+.mapa-nota { margin: 10px 20px 0; font-size: 13px; line-height: 1.35; color: var(--texto-2); }
+
+.mapa { padding: 8px 0 120px; }
+.mapa.con-proximo { padding-bottom: 210px; }
+.ruta { padding: 18px 20px 0; }
+.ruta-titulo {
+  margin: 0 0 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 24px;
+  line-height: 1;
+  font-weight: 800;
+  font-stretch: 80%;
+  color: var(--serie);
+}
+.ruta-titulo span { font-size: 13px; font-weight: 600; font-stretch: 100%; color: var(--texto-2); }
+.ruta-cuerpo { display: flex; }
+.ruta-trazo { flex: 0 0 76px; display: block; overflow: visible; }
+.ruta-paradas { flex: 1; min-width: 0; padding-left: 8px; }
+.parada {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  text-decoration: none;
+  color: var(--tinta);
+}
+.parada-nombre { font-size: 16px; font-weight: 700; line-height: 1.1; }
+.parada:hover .parada-nombre,
+.parada:focus-visible .parada-nombre { text-decoration: underline; text-decoration-color: var(--serie); text-underline-offset: 3px; }
+.parada-num { font-size: 12px; font-weight: 700; color: var(--texto-2); }
+.parada-num.tinta { color: var(--serie); }
+.parada-mano { font-size: 20px; line-height: 1; color: var(--serie); }
+.parada-bus {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 2px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--texto-2);
+}
+.parada-bus svg { flex: 0 0 auto; }
+@keyframes pulso { 0% { r: 11; opacity: 0.5; } 100% { r: 24; opacity: 0; } }
+.pulso { animation: pulso 1.8s ease-out infinite; }
+
+.proximo {
+  position: fixed;
+  left: 50%;
+  bottom: 104px;
+  transform: translateX(-50%);
+  width: min(408px, calc(100% - 32px));
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px 12px 14px;
+  border-radius: 22px;
+  background: var(--serie);
+  color: #FFFFFF;
+  text-decoration: none;
+  box-shadow: 0 10px 24px color-mix(in srgb, var(--serie) 30%, transparent);
+  z-index: 40;
+}
+.proximo-estampilla { flex: 0 0 56px; height: 60px; transform: rotate(-4deg); }
+.proximo-estampilla svg { width: 56px; height: 60px; display: block; }
+.proximo-textos { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+.proximo-sel { font-size: 13px; font-weight: 600; opacity: 0.9; }
+.proximo-nombre { font-size: 22px; line-height: 1; font-weight: 800; font-stretch: 80%; }
+
 @media (prefers-reduced-motion: reduce) {
   .foil { animation: none; }
   .hueco { transition: none; }
+  .pulso { animation: none; opacity: 0; }
 }

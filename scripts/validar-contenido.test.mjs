@@ -93,3 +93,32 @@ test('serie que apunta a una parada inexistente', () => {
 test('parada sin fuentes debe decirlo en las notas', () => {
   falla(contenido({ fuentes: [], verificado_por: '', ultima_verificacion: null, notas: '' }), /faltan fuentes/);
 });
+
+const transporteBueno = (cambios = {}) => ({
+  opciones: [
+    { modo: 'metrobus', ruta: 'C000', nombre_oficial: 'Ruta de prueba', subir_en: 'Terminal', bajar_en: null, indicacion: null }
+  ],
+  fuentes: [{ titulo: 'Operador', url: 'https://example.org/rutas', consultado: '2026-12-09' }],
+  ultima_verificacion: '2026-12-09',
+  notas: '',
+  ...cambios
+});
+
+test('transporte público correcto, y vacío cuando se investigó y no hay', () => {
+  assert.deepEqual(validarContenido(contenido({ transporte_publico: transporteBueno() })), []);
+  assert.deepEqual(validarContenido(contenido({ transporte_publico: transporteBueno({ opciones: [] }) })), []);
+});
+
+test('transporte público sin fuente o sin fecha', () => {
+  falla(contenido({ transporte_publico: transporteBueno({ fuentes: [] }) }), /transporte_publico necesita al menos una fuente/);
+  falla(contenido({ transporte_publico: transporteBueno({ ultima_verificacion: null }) }), /necesita ultima_verificacion/);
+});
+
+test('opción de transporte inválida', () => {
+  const mala = { modo: 'taxi', ruta: '', nombre_oficial: null, subir_en: null, bajar_en: null, indicacion: { es: 'solo es' } };
+  const c = contenido({ transporte_publico: transporteBueno({ opciones: [mala] }) });
+  falla(c, /modo inválido "taxi"/);
+  falla(c, /falta la ruta/);
+  falla(c, /al menos dónde subir o dónde bajar/);
+  falla(c, /indicación necesita es y en/);
+});

@@ -27,6 +27,7 @@ scripts/validar-contenido.test.mjs   sus pruebas
 | `ultima_verificacion` | Fecha AAAA-MM-DD de la última revisión de las fuentes, o `null` si nunca se verificó. |
 | `verificado_por` | Quién revisó y cómo (por ejemplo, "investigación de escritorio, sin visita de campo"). Vacío si nadie lo verificó. |
 | `notas` | Lo que falta por confirmar y cualquier advertencia sobre los datos. Puede ser texto vacío. |
+| `transporte_publico` | Opcional. Cómo llegar en Metro o MetroBus: `{ "opciones", "fuentes", "ultima_verificacion", "notas" }`. Cada opción es `{ "modo", "ruta", "nombre_oficial", "subir_en", "bajar_en", "indicacion" }`, con `modo` igual a `metro` o `metrobus` y al menos `subir_en` o `bajar_en`. Si el campo no está, todavía no se investigó; si `opciones` está vacía, se investigó y no hay Metro ni MetroBus cerca. Las rutas cambian, así que siempre lleva fuente y fecha. La fuente de registro es el operador (Metro de Panamá, MiBus); un mapa comercial como Google Maps sirve para contrastar y se menciona en `notas`, pero sus datos no se copian. |
 | `arte` | `{ "archivo", "tipo", "credito" }`. El tipo es `provisional-ia` o `artista`. Si la parada todavía no tiene ilustración, los tres campos van vacíos. |
 | `presentacion` | Datos solo de interfaz: código y título de la estampilla, texto del matasellos, sector, etiqueta corta, cómo llegar, posición en el mapa esquemático, código QR y si aparece obtenida en la demo. El validador no los revisa. |
 

@@ -1,7 +1,8 @@
 /**
  * Gorgona · concept web (Álbum Panamá).
  * Lee las series y paradas de contenido/ (modelo en docs/CONTENIDO.md).
- * Rutas:  #/                 índice provisional de paradas
+ * Rutas:  #/                 pasaporte
+ *         #/mapa             mapa en esquema
  *         #/lugar/<id>        página de lugar
  */
 
@@ -37,6 +38,13 @@ const TEXTOS = {
     coordenadas: (c) => `Coordenadas ${c}. Radio para sellar: `,
     sinCoordenadas: 'Coordenadas pendientes.',
     estadoVisita: 'Estado de visita',
+    transporte: 'En transporte público',
+    sinTransporte: 'Según las fuentes, no hay Metro ni MetroBus cerca.',
+    transporteSinInvestigar: 'Todavía no investigamos cómo llegar en transporte público.',
+    conFuente: (f) => `Con fuente · ${f}`,
+    subir: 'subir en',
+    bajar: 'bajar en',
+    fuente: 'Fuente',
     verificacion: 'Última verificación',
     sinVerificar: 'Nadie ha verificado este lugar todavía.',
     notas: 'Notas de curaduría',
@@ -74,7 +82,17 @@ const TEXTOS = {
       c === 0 ? 'Todavía en blanco. El primero es el que más se recuerda.' : c === n ? '¡Cerrada! Todas tuyas.' : `Te faltan ${n - c} para cerrarla.`,
     sellada: (n) => `${n}, sellada`,
     nav: { mapa: 'Mapa', pasaporte: 'Pasaporte', sellar: 'Sellar', recuerdos: 'Recuerdos', perfil: 'Perfil' },
-    pronto: 'Próximamente'
+    pronto: 'Próximamente',
+    tuMapa: 'Tu mapa',
+    esquema: 'Esquema · no a escala',
+    filtro: 'Filtrar series',
+    todas: 'Todas',
+    estuviste: '¡aquí estuviste!',
+    siguienteMapa: 'siguiente',
+    sellado: 'sellado',
+    proximo: 'Tu próximo sello',
+    mapaAria: (n) => `Esquema de la serie ${n} y sus lugares, en el orden de la serie`,
+    ordenNota: 'Los lugares van en el orden de la serie, no en su posición real.'
   },
   en: {
     titulo: 'Collect Panama',
@@ -102,6 +120,13 @@ const TEXTOS = {
     coordenadas: (c) => `Coordinates ${c}. Stamping radius: `,
     sinCoordenadas: 'Coordinates pending.',
     estadoVisita: 'Visiting status',
+    transporte: 'By public transport',
+    sinTransporte: 'According to our sources, there is no Metro or MetroBus nearby.',
+    transporteSinInvestigar: 'We have not looked into public transport here yet.',
+    conFuente: (f) => `Sourced · ${f}`,
+    subir: 'board at',
+    bajar: 'get off at',
+    fuente: 'Source',
     verificacion: 'Last checked',
     sinVerificar: 'Nobody has checked this place yet.',
     notas: 'Curation notes',
@@ -139,7 +164,17 @@ const TEXTOS = {
       c === 0 ? 'Still blank. The first one is the one you remember.' : c === n ? 'Closed! All yours.' : `${n - c} more to close it.`,
     sellada: (n) => `${n}, stamped`,
     nav: { mapa: 'Map', pasaporte: 'Passport', sellar: 'Stamp', recuerdos: 'Memories', perfil: 'Profile' },
-    pronto: 'Coming soon'
+    pronto: 'Coming soon',
+    tuMapa: 'Your map',
+    esquema: 'Diagram · not to scale',
+    filtro: 'Filter series',
+    todas: 'All',
+    estuviste: 'you were here!',
+    siguienteMapa: 'next',
+    sellado: 'stamped',
+    proximo: 'Your next stamp',
+    mapaAria: (n) => `Diagram of the ${n} series and its places, in series order`,
+    ordenNota: 'Places follow the order of the series, not their real position.'
   }
 };
 
@@ -276,6 +311,55 @@ async function cargarContenido() {
 }
 
 // ---------- Página de lugar ----------
+// ---------- Transporte público ----------
+const MODO = { metro: 'Metro', metrobus: 'MetroBus' };
+
+function filaTransporte(p) {
+  const T = t();
+  const L = estado.lang;
+  const tp = p.transporte_publico;
+  if (!tp) return { k: T.transporte, v: T.transporteSinInvestigar, chip: ['pend', T.porVerificar] };
+  if (tp.opciones.length === 0) {
+    return { k: T.transporte, v: T.sinTransporte, chip: ['ok', T.conFuente(fecha(tp.ultima_verificacion))], extra: fuentesTransporte(tp) };
+  }
+  const vistas = new Set(); // una misma indicación (p. ej. la de Albrook) se dice una sola vez
+  const opciones = tp.opciones
+    .map((o) => {
+      const ind = o.indicacion && !vistas.has(o.indicacion[L]) ? o.indicacion[L] : '';
+      if (ind) vistas.add(ind);
+      const linea = `<strong>${MODO[o.modo]} ${esc(o.ruta)}</strong>${o.nombre_oficial ? ` <span class="ruta-oficial">${esc(o.nombre_oficial)}</span>` : ''}`;
+      const pasos = [o.subir_en && `${T.subir} ${esc(o.subir_en)}`, o.bajar_en && `${T.bajar} ${esc(o.bajar_en)}`].filter(Boolean).join(', ');
+      return `<li>${linea}${pasos ? `<br>${pasos}.` : ''}${ind ? ` ${esc(ind)}` : ''}</li>`;
+    })
+    .join('');
+  return {
+    k: T.transporte,
+    v: `<ul class="transporte">${opciones}</ul>`,
+    chip: ['ok', T.conFuente(fecha(tp.ultima_verificacion))],
+    extra: fuentesTransporte(tp)
+  };
+}
+
+function fuentesTransporte(tp) {
+  const T = t();
+  const enlaces = tp.fuentes
+    .map((f) => `<a href="${url(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.titulo)}</a>`)
+    .join(' · ');
+  return `<dd class="fuente-dato">${T.fuente}: ${enlaces}</dd>${tp.notas ? `<dd class="fuente-dato" lang="es">${esc(tp.notas)}</dd>` : ''}`;
+}
+
+/** Texto corto para el mapa: "Metro · 5 de Mayo" o "MetroBus · C642 · C640". */
+function resumenTransporte(p) {
+  const tp = p.transporte_publico;
+  if (!tp || tp.opciones.length === 0) return '';
+  const metro = tp.opciones.filter((o) => o.modo === 'metro').map((o) => o.bajar_en || o.subir_en);
+  const bus = tp.opciones.filter((o) => o.modo === 'metrobus').map((o) => o.ruta);
+  return [metro.length && `Metro · ${metro.join(' · ')}`, bus.length && `MetroBus · ${bus.join(' · ')}`]
+    .filter(Boolean)
+    .map(esc)
+    .join(' / ');
+}
+
 function paginaLugar(p) {
   const T = t();
   const L = estado.lang;
@@ -313,6 +397,7 @@ function paginaLugar(p) {
       v: p.coordenadas ? `${T.coordenadas(coordTexto(p.coordenadas))}${p.radio_m} m.` : T.sinCoordenadas,
       chip: conFuentes && p.coordenadas ? ['ok', `&check; ${T.confirmado(fecha(p.ultima_verificacion))}`] : ['pend', T.porVerificar]
     },
+    filaTransporte(p),
     {
       k: T.estadoVisita,
       v: T.estados[p.estado],
@@ -334,6 +419,7 @@ function paginaLugar(p) {
         <dt><span>${f.k}</span>${f.chip ? `<span class="chip ${f.chip[0]}">${f.chip[1]}</span>` : ''}</dt>
         <dd class="${f.clase || ''}"${f.lang && L !== f.lang ? ` lang="${f.lang}"` : ''}>${f.v}</dd>
         ${f.sub ? `<dd class="fuente-dato" lang="es">${esc(f.sub)}</dd>` : ''}
+        ${f.extra || ''}
       </div>`
     )
     .join('');
@@ -472,9 +558,11 @@ function barraNavegacion(activa) {
   };
   const puesto = (k) => {
     const svg = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">${icono[k]}</svg>`;
-    return k === activa
-      ? `<a class="nav-puesto" href="#/" aria-current="page">${svg}<span>${T.nav[k]}</span></a>`
-      : `<button type="button" class="nav-puesto" aria-disabled="true" title="${T.pronto}">${svg}<span>${T.nav[k]}</span></button>`;
+    const destino = { mapa: '#/mapa', pasaporte: '#/' }[k];
+    if (destino) {
+      return `<a class="nav-puesto" href="${destino}"${k === activa ? ' aria-current="page"' : ''}>${svg}<span>${T.nav[k]}</span></a>`;
+    }
+    return `<button type="button" class="nav-puesto" aria-disabled="true" title="${T.pronto}">${svg}<span>${T.nav[k]}</span></button>`;
   };
   return `
     <nav class="nav" aria-label="Principal">
@@ -527,6 +615,124 @@ function paginaPasaporte() {
     ${barraNavegacion('pasaporte')}`;
 }
 
+// ---------- Mapa (esquema) ----------
+let filtroMapa = 'todas';
+const FILA = 84; // alto de cada parada en el esquema
+
+/** La parada más reciente que el visitante selló, o null. */
+function ultimaSellada() {
+  let mejor = null;
+  for (const [id, r] of Object.entries(estado.conseguidas)) {
+    if (PARADAS.has(id) && (!mejor || r.fecha > mejor.r.fecha)) mejor = { id, r };
+  }
+  return mejor ? mejor.id : null;
+}
+
+/** Lo que toca después: la primera parada pendiente de la serie filtrada,
+ *  o de la serie del último sello, o de la primera serie con pendientes. */
+function proximaParada() {
+  const ultima = ultimaSellada();
+  const orden = filtroMapa !== 'todas'
+    ? SERIES.filter((s) => s.id === filtroMapa)
+    : [...SERIES].sort((a, b) => (b.paradas.includes(ultima) ? 1 : 0) - (a.paradas.includes(ultima) ? 1 : 0));
+  for (const s of orden) {
+    const j = s.paradas.findIndex((id) => !estado.conseguidas[id]);
+    if (j >= 0) return { serie: s, parada: PARADAS.get(s.paradas[j]), j };
+  }
+  return null;
+}
+
+function lineaSerie(s, k, proxima, ultima) {
+  const T = t();
+  const L = estado.lang;
+  const n = s.paradas.length;
+  const alto = n * FILA;
+  // El trazo serpentea entre dos columnas para leerse como ruta, no como lista.
+  const xs = s.paradas.map((_, j) => (j % 2 === 0 ? 24 : 52));
+  const ys = s.paradas.map((_, j) => j * FILA + FILA / 2);
+  let d = `M${xs[0]},${ys[0] - FILA / 2 + 6}L${xs[0]},${ys[0]}`;
+  for (let j = 1; j < n; j++) {
+    const m = (ys[j - 1] + ys[j]) / 2;
+    d += ` C${xs[j - 1]},${m} ${xs[j]},${m} ${xs[j]},${ys[j]}`;
+  }
+  d += ` L${xs[n - 1]},${ys[n - 1] + FILA / 2 - 6}`;
+
+  const puntos = s.paradas.map((id, j) => {
+    const x = xs[j], y = ys[j];
+    if (estado.conseguidas[id]) {
+      return `${id === ultima ? `<circle class="pulso" cx="${x}" cy="${y}" r="11" fill="var(--serie)"/>` : ''}
+        <circle cx="${x}" cy="${y}" r="13" fill="var(--serie)" stroke="#FFFFFF" stroke-width="4"/>
+        <path d="M${x - 6} ${y}l4 4 8-8" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`;
+    }
+    const esProx = proxima && proxima.parada.id === id;
+    return `<circle cx="${x}" cy="${y}" r="${esProx ? 12 : 10}" fill="#FFFFFF" stroke="var(--serie)" stroke-width="${esProx ? 6 : 5}"/>`;
+  }).join('');
+
+  const filas = s.paradas.map((id, j) => {
+    const p = PARADAS.get(id);
+    const num = dos(j + 1);
+    let detalle = `<span class="parada-num">${num}</span>`;
+    if (id === ultima) detalle = `<span class="mano parada-mano">${T.estuviste}</span>`;
+    else if (estado.conseguidas[id]) detalle = `<span class="parada-num tinta">${num} · ${T.sellado}</span>`;
+    else if (proxima && proxima.parada.id === id) detalle = `<span class="parada-num tinta">${num} · ${T.siguienteMapa}</span>`;
+    const bus = resumenTransporte(p);
+    return `
+      <a class="parada" href="#/lugar/${esc(id)}" style="height:${FILA}px">
+        <span class="parada-nombre">${esc(p.nombre[L])}</span>
+        ${detalle}
+        ${bus ? `<span class="parada-bus"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M8 21l1.5-4M16 21l-1.5-4"/></svg>${bus}</span>` : ''}
+      </a>`;
+  }).join('');
+
+  const c = s.paradas.filter((id) => estado.conseguidas[id]).length;
+  return `
+    <section class="ruta" style="--serie:${esc(s.presentacion.color)}" aria-label="${esc(s.nombre[L])}">
+      <h2 class="ruta-titulo"><span>${T.serie} ${dos(k + 1)} · ${c}/${n}</span>${esc(s.nombre[L])}</h2>
+      <div class="ruta-cuerpo">
+        <svg class="ruta-trazo" viewBox="0 0 76 ${alto}" width="76" height="${alto}" role="img" aria-label="${esc(T.mapaAria(s.nombre[L]))}">
+          <path d="${d}" fill="none" stroke="var(--serie)" stroke-width="12" stroke-linecap="round"/>
+          ${puntos}
+        </svg>
+        <div class="ruta-paradas">${filas}</div>
+      </div>
+    </section>`;
+}
+
+function paginaMapa() {
+  const T = t();
+  const L = estado.lang;
+  const ultima = ultimaSellada();
+  const proxima = proximaParada();
+  const visibles = SERIES.map((s, k) => [s, k]).filter(([s]) => filtroMapa === 'todas' || s.id === filtroMapa);
+  const chip = (id, texto, color) =>
+    `<button type="button" class="chip-filtro" data-filtro="${esc(id)}" aria-pressed="${filtroMapa === id}" style="--serie:${esc(color)}">${esc(texto)}</button>`;
+
+  const tarjeta = proxima
+    ? `<a class="proximo" href="#/lugar/${esc(proxima.parada.id)}" style="--serie:${esc(proxima.serie.presentacion.color)}">
+         <span class="proximo-estampilla" aria-hidden="true">${estampillaVacia(proxima.parada, dos(proxima.j + 1), '')}</span>
+         <span class="proximo-textos">
+           <span class="proximo-sel">${T.proximo}</span>
+           <span class="proximo-nombre">${esc(proxima.parada.nombre[L])}</span>
+         </span>
+         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+       </a>`
+    : '';
+
+  return `
+    <header class="mapa-cabeza">
+      <h1>${T.tuMapa}</h1>
+      <span class="esquema">${T.esquema}</span>
+    </header>
+    <div class="filtros" role="group" aria-label="${T.filtro}">
+      ${chip('todas', T.todas, '#111111')}
+      ${SERIES.map((s) => chip(s.id, s.nombre[L], s.presentacion.color)).join('')}
+    </div>
+    <p class="mapa-nota">${T.ordenNota}</p>
+    <div class="mapa${proxima ? ' con-proximo' : ''}">${visibles.map(([s, k]) => lineaSerie(s, k, proxima, ultima)).join('')}</div>
+    ${tarjeta}
+    <div style="--serie:${esc((proxima ? proxima.serie : SERIES[0]).presentacion.color)}">${barraNavegacion('mapa')}</div>`;
+}
+
 // ---------- Enrutado y eventos ----------
 const app = document.getElementById('app');
 
@@ -537,6 +743,9 @@ function pintar() {
     const p = PARADAS.get(ruta[1]);
     app.innerHTML = p ? paginaLugar(p) : `<p class="bloque">${t().noEncontrado} <a href="#/">${t().pasaporte}</a></p>`;
     document.title = p ? `${p.nombre[estado.lang]} · Gorgona` : 'Gorgona';
+  } else if (location.hash === '#/mapa') {
+    app.innerHTML = paginaMapa();
+    document.title = `${t().tuMapa} · Gorgona`;
   } else {
     app.innerHTML = paginaPasaporte();
     document.title = `Gorgona · ${t().titulo}`;
@@ -548,6 +757,12 @@ app.addEventListener('click', (e) => {
   if (idioma) {
     estado.lang = idioma.dataset.lang;
     guardarEstado();
+    pintar();
+    return;
+  }
+  const filtro = e.target.closest('[data-filtro]');
+  if (filtro) {
+    filtroMapa = filtro.dataset.filtro;
     pintar();
     return;
   }

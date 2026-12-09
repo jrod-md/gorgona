@@ -13,6 +13,7 @@ import { fileURLToPath } from 'node:url';
 
 export const ESTADOS = ['abierto', 'en restauración', 'cerrado', 'desconocido'];
 export const TIPOS_ARTE = ['provisional-ia', 'artista'];
+export const MODOS_TRANSPORTE = ['metro', 'metrobus'];
 // Caja que contiene el territorio de Panamá (con un margen pequeño).
 export const PANAMA = { latMin: 7.0, latMax: 9.75, lonMin: -83.1, lonMax: -77.1 };
 
@@ -37,6 +38,32 @@ function validarFuente(f, donde, errores) {
   if (!esTexto(f.titulo)) errores.push(`${donde}: falta el título`);
   if (!esUrl(f.url)) errores.push(`${donde}: URL ausente o inválida`);
   if (!esFecha(f.consultado)) errores.push(`${donde}: falta la fecha de consulta (AAAA-MM-DD)`);
+}
+
+/** Campo opcional: si no está, no se ha investigado. Si está, cada dato lleva fuente y fecha,
+ *  porque las rutas de transporte cambian. Una lista de opciones vacía significa
+ *  "se investigó y no hay Metro ni MetroBus cerca". */
+function validarTransporte(t, d, errores) {
+  if (t === undefined) return;
+  if (!t || typeof t !== 'object') return errores.push(`${d}: transporte_publico debe ser un objeto`);
+  if (!Array.isArray(t.opciones)) errores.push(`${d}: transporte_publico necesita una lista de opciones (puede estar vacía)`);
+  else {
+    t.opciones.forEach((o, j) => {
+      const dd = `${d}, transporte ${j + 1}`;
+      if (!o || typeof o !== 'object') return errores.push(`${dd}: no es un objeto`);
+      if (!MODOS_TRANSPORTE.includes(o.modo)) errores.push(`${dd}: modo inválido "${o.modo}" (usa ${MODOS_TRANSPORTE.join(' o ')})`);
+      if (!esTexto(o.ruta)) errores.push(`${dd}: falta la ruta o línea`);
+      for (const k of ['nombre_oficial', 'subir_en', 'bajar_en']) {
+        if (o[k] !== null && !esTexto(o[k])) errores.push(`${dd}: ${k} debe ser texto o null`);
+      }
+      if (o.subir_en === null && o.bajar_en === null) errores.push(`${dd}: indica al menos dónde subir o dónde bajar`);
+      if (o.indicacion !== null && !esBilingue(o.indicacion)) errores.push(`${dd}: la indicación necesita es y en, o null`);
+    });
+  }
+  if (!Array.isArray(t.fuentes) || t.fuentes.length === 0) errores.push(`${d}: transporte_publico necesita al menos una fuente`);
+  else t.fuentes.forEach((f, j) => validarFuente(f, `${d}, fuente de transporte ${j + 1}`, errores));
+  if (!esFecha(t.ultima_verificacion)) errores.push(`${d}: transporte_publico necesita ultima_verificacion (AAAA-MM-DD)`);
+  if (typeof t.notas !== 'string') errores.push(`${d}: transporte_publico necesita notas (puede ser texto vacío)`);
 }
 
 function validarParada(p, i, errores) {
@@ -97,6 +124,8 @@ function validarParada(p, i, errores) {
     errores.push(`${d}: tiene fecha de verificación pero ninguna fuente`);
   }
   if (typeof p.verificado_por !== 'string') errores.push(`${d}: falta verificado_por (puede ser texto vacío)`);
+
+  validarTransporte(p.transporte_publico, d, errores);
 
   const a = p.arte;
   if (!a || typeof a !== 'object') errores.push(`${d}: falta el objeto arte`);
