@@ -100,7 +100,7 @@ assets/logo/              wordmark e ícono finales, en SVG y PNG
 assets/estampillas/       las estampillas del Pliego 01 (SVG maestro, PNG a color y PNG en línea)
 assets/readme/            imágenes de este README
 docs/                     concepto, identidad, investigación y decisiones
-herramientas/vectorizar/  scripts que separan las tintas y convierten las ilustraciones en SVG
+herramientas/vectorizar/  scripts del logo (separación de tintas) y de montaje de estampillas
 ```
 
 ## Documentación
