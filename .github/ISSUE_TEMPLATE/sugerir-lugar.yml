@@ -1,0 +1,38 @@
+name: Sugerir un lugar
+description: Propón un lugar de Panamá para una serie de estampillas.
+title: "Sugerencia de lugar: "
+labels: ["sugerencia de lugar"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por la sugerencia. Las series de Gorgona se arman a partir de una fuente o una designación externa (por ejemplo, Patrimonio Mundial o una declaratoria nacional), no por preferencia personal. Por eso pedimos una fuente.
+  - type: input
+    id: nombre
+    attributes:
+      label: Nombre del lugar
+      placeholder: "Ej.: Fuerte de San Jerónimo"
+    validations:
+      required: true
+  - type: textarea
+    id: ubicacion
+    attributes:
+      label: Ubicación
+      description: Provincia y distrito, una dirección o un enlace a un mapa. Coordenadas si las tienes.
+    validations:
+      required: true
+  - type: textarea
+    id: por-que
+    attributes:
+      label: Por qué debería estar
+      description: Qué lo hace importante y en qué serie encajaría.
+    validations:
+      required: true
+  - type: input
+    id: fuente
+    attributes:
+      label: Fuente
+      description: Un enlace a una fuente oficial o confiable (autoridad del sitio, municipio, UNESCO, ley o declaratoria).
+      placeholder: "https://"
+    validations:
+      required: true

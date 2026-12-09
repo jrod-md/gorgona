@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "series": [
+    {
+      "id": "ejemplo",
+      "nombre": {
+        "es": "Ejemplo",
+        "en": "Example"
+      },
+      "descripcion": {
+        "es": "Los ocho lugares de la primera versión de la demo, entre el Canal y el Casco Antiguo. Sirven para probar la app; no son una ruta curada.",
+        "en": "The eight places from the first version of the demo, between the Canal and the Old Quarter. They exist to test the app; they are not a curated route."
+      },
+      "criterio": "Selección de ejemplo hecha para la primera versión de la demo, sin una fuente o designación externa. Pendiente de reemplazar por series basadas en fuentes.",
+      "paradas": [
+        "gorgona",
+        "barro-colorado",
+        "gamboa",
+        "miraflores",
+        "plaza-independencia",
+        "arco-chato",
+        "las-bovedas",
+        "panama-viejo"
+      ],
+      "presentacion": {
+        "codigo": "SERIE 01",
+        "subtitulo": {
+          "es": "Lugares de ejemplo sin verificar",
+          "en": "Unverified sample places"
+        },
+        "color": "#1D5FA6"
+      }
+    },
+    {
+      "id": "ruta-colonial-transistmica",
+      "nombre": {
+        "es": "Ruta Colonial Transístmica",
+        "en": "Colonial Transisthmian Route"
+      },
+      "descripcion": {
+        "es": "Los seis componentes de la Ruta Colonial Transístmica de Panamá inscritos por la UNESCO en 2025: el castillo del Caribe, tres secciones del Camino de Cruces y las dos ciudades de Panamá en el Pacífico.",
+        "en": "The six component parts of the Colonial Transisthmian Route of Panamá inscribed by UNESCO in 2025: the Caribbean castle, three sections of the Camino de Cruces and the two Panama cities on the Pacific."
+      },
+      "criterio": "Componentes de la Ruta Colonial Transístmica de Panamá inscritos en la Lista del Patrimonio Mundial de la UNESCO.",
+      "fuente_criterio": {
+        "titulo": "UNESCO, Decisión 47 COM 8B.33 (inscripción, 2025)",
+        "url": "https://whc.unesco.org/en/decisions/8967",
+        "consultado": "2026-12-09"
+      },
+      "paradas": [
+        "ruta-001-san-lorenzo",
+        "ruta-002-camino-de-cruces-1",
+        "ruta-003-camino-de-cruces-2",
+        "ruta-004-camino-de-cruces-3",
+        "ruta-005-panama-viejo",
+        "ruta-006-casco-antiguo"
+      ],
+      "presentacion": {
+        "codigo": "UNESCO 1582",
+        "subtitulo": {
+          "es": "Patrimonio Mundial · 6 componentes",
+          "en": "World Heritage · 6 component parts"
+        },
+        "color": "#B8352B"
+      }
+    }
+  ]
+}
