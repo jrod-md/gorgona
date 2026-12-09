@@ -24,7 +24,7 @@
       "verificado_por": "",
       "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
       "arte": {
-        "archivo": "assets/logo/gorgona_estampilla.svg",
+        "archivo": "assets/estampillas/01_gorgona.png",
         "tipo": "provisional-ia",
         "credito": "Ilustración provisional generada con IA"
       },
@@ -77,7 +77,7 @@
       "verificado_por": "",
       "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
       "arte": {
-        "archivo": "js/stamps.js#barro-colorado",
+        "archivo": "assets/estampillas/02_barro_colorado.png",
         "tipo": "provisional-ia",
         "credito": "Ilustración provisional generada con IA"
       },
@@ -128,7 +128,7 @@
       "verificado_por": "",
       "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
       "arte": {
-        "archivo": "js/stamps.js#gamboa",
+        "archivo": "assets/estampillas/03_gamboa.png",
         "tipo": "provisional-ia",
         "credito": "Ilustración provisional generada con IA"
       },
@@ -179,7 +179,7 @@
       "verificado_por": "",
       "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
       "arte": {
-        "archivo": "js/stamps.js#miraflores",
+        "archivo": "assets/estampillas/04_miraflores.png",
         "tipo": "provisional-ia",
         "credito": "Ilustración provisional generada con IA"
       },
@@ -230,7 +230,7 @@
       "verificado_por": "",
       "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
       "arte": {
-        "archivo": "js/stamps.js#plaza-independencia",
+        "archivo": "assets/estampillas/05_plaza_independencia.png",
         "tipo": "provisional-ia",
         "credito": "Ilustración provisional generada con IA"
       },
@@ -281,7 +281,7 @@
       "verificado_por": "",
       "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
       "arte": {
-        "archivo": "js/stamps.js#arco-chato",
+        "archivo": "assets/estampillas/06_arco_chato.png",
         "tipo": "provisional-ia",
         "credito": "Ilustración provisional generada con IA"
       },
@@ -332,7 +332,7 @@
       "verificado_por": "",
       "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
       "arte": {
-        "archivo": "js/stamps.js#las-bovedas",
+        "archivo": "assets/estampillas/07_bovedas.png",
         "tipo": "provisional-ia",
         "credito": "Ilustración provisional generada con IA"
       },
@@ -383,7 +383,7 @@
       "verificado_por": "",
       "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
       "arte": {
-        "archivo": "js/stamps.js#panama-viejo",
+        "archivo": "assets/estampillas/08_panama_viejo.png",
         "tipo": "provisional-ia",
         "credito": "Ilustración provisional generada con IA"
       },
