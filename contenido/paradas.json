@@ -1,0 +1,880 @@
+{
+  "version": 1,
+  "paradas": [
+    {
+      "id": "gorgona",
+      "serie": "ejemplo",
+      "nombre": {
+        "es": "Gorgona (Lago Gatún)",
+        "en": "Gorgona (Lake Gatun)"
+      },
+      "descripcion": {
+        "es": "Pueblo de la ruta transístmica evacuado y desmantelado entre 1907 y 1913 cuando se cerró la represa de Gatún. Sus habitantes fueron reubicados hacia la costa del Pacífico, dando origen a Nueva Gorgona.",
+        "en": "A transisthmian route town evacuated and dismantled between 1907 and 1913 when Gatun Dam flooded the Chagres valley. Its residents were relocated to the Pacific coast, founding Nueva Gorgona."
+      },
+      "coordenadas": {
+        "lat": 9.2,
+        "lon": -79.9
+      },
+      "radio_m": 250,
+      "designacion_oficial": null,
+      "fuentes": [],
+      "estado": "desconocido",
+      "ultima_verificacion": null,
+      "verificado_por": "",
+      "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
+      "arte": {
+        "archivo": "assets/logo/gorgona_estampilla.svg",
+        "tipo": "provisional-ia",
+        "credito": "Ilustración provisional generada con IA"
+      },
+      "presentacion": {
+        "codigo": "01 · GATÚN",
+        "titulo_estampilla": "GORGONA",
+        "matasellos": "GORGONA · GATÚN",
+        "sector": {
+          "es": "Lago Gatún · Zona histórica",
+          "en": "Lake Gatun · Historic zone"
+        },
+        "etiqueta": {
+          "es": "El pueblo bajo el agua",
+          "en": "The town beneath the lake"
+        },
+        "como_llegar": {
+          "es": "Referencia histórica del lago Gatún. En la app real este sello se desbloquea desde los miradores y muelles autorizados del canal.",
+          "en": "Historic Lake Gatun reference point. In the full app this stamp unlocks from authorized Canal overlooks and docks."
+        },
+        "mapa": {
+          "x": 84,
+          "y": 74
+        },
+        "qr": "GORGONA-01-GATUN",
+        "coleccionada_por_defecto": true,
+        "fecha_por_defecto": "2026-12-07",
+        "metodo_por_defecto": "GPS"
+      }
+    },
+    {
+      "id": "barro-colorado",
+      "serie": "ejemplo",
+      "nombre": {
+        "es": "Isla Barro Colorado",
+        "en": "Barro Colorado Island"
+      },
+      "descripcion": {
+        "es": "Cima de una colina que quedó aislada como isla al subir las aguas del lago Gatún. Declarada reserva biológica en 1923, alberga árboles Panamá y cuipos estudiados desde hace más de un siglo.",
+        "en": "Hilltop isolated as an island when Lake Gatun rose. Designated a biological reserve in 1923, it preserves century-old Panama and cuipo trees studied continuously for over a hundred years."
+      },
+      "coordenadas": {
+        "lat": 9.1547,
+        "lon": -79.8481
+      },
+      "radio_m": 250,
+      "designacion_oficial": null,
+      "fuentes": [],
+      "estado": "desconocido",
+      "ultima_verificacion": null,
+      "verificado_por": "",
+      "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
+      "arte": {
+        "archivo": "js/stamps.js#barro-colorado",
+        "tipo": "provisional-ia",
+        "credito": "Ilustración provisional generada con IA"
+      },
+      "presentacion": {
+        "codigo": "02 · GATÚN",
+        "titulo_estampilla": "BARRO COLORADO",
+        "matasellos": "BARRO COLORADO",
+        "sector": {
+          "es": "Lago Gatún · Reserva biológica",
+          "en": "Lake Gatun · Biological reserve"
+        },
+        "etiqueta": {
+          "es": "Laboratorio de bosque tropical",
+          "en": "Tropical forest laboratory"
+        },
+        "como_llegar": {
+          "es": "Acceso únicamente con visita coordinada desde Gamboa. Bajo el dosel denso, el QR en el muelle respalda la señal GPS.",
+          "en": "Access by coordinated boat visit from Gamboa. Under dense canopy, the dockside QR backs up weak GPS signal."
+        },
+        "mapa": {
+          "x": 132,
+          "y": 112
+        },
+        "qr": "GORGONA-02-BCI",
+        "coleccionada_por_defecto": false
+      }
+    },
+    {
+      "id": "gamboa",
+      "serie": "ejemplo",
+      "nombre": {
+        "es": "Puente de Gamboa",
+        "en": "Gamboa Bridge"
+      },
+      "descripcion": {
+        "es": "Cruce metálico y de madera sobre el río Chagres, justo donde el río alimenta el cauce del Canal junto a la selva de Soberanía y la antigua línea del ferrocarril de 1855.",
+        "en": "Iron-and-wood crossing over the Chagres River right where it feeds the Canal alongside Soberanía rainforest and the 1855 transcontinental railroad corridor."
+      },
+      "coordenadas": {
+        "lat": 9.1142,
+        "lon": -79.6956
+      },
+      "radio_m": 250,
+      "designacion_oficial": null,
+      "fuentes": [],
+      "estado": "desconocido",
+      "ultima_verificacion": null,
+      "verificado_por": "",
+      "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
+      "arte": {
+        "archivo": "js/stamps.js#gamboa",
+        "tipo": "provisional-ia",
+        "credito": "Ilustración provisional generada con IA"
+      },
+      "presentacion": {
+        "codigo": "03 · CHAGRES",
+        "titulo_estampilla": "PUENTE GAMBOA",
+        "matasellos": "GAMBOA · CHAGRES",
+        "sector": {
+          "es": "Desembocadura del Chagres",
+          "en": "Chagres River confluence"
+        },
+        "etiqueta": {
+          "es": "Cruce histórico de un carril",
+          "en": "Historic single-lane crossing"
+        },
+        "como_llegar": {
+          "es": "Al pie del puente antiguo hay cobertura irregular; el cartel junto al mirador incluye código QR de respaldo.",
+          "en": "Mobile reception fluctuates by the old bridge; the overlook plaque carries a backup QR code."
+        },
+        "mapa": {
+          "x": 196,
+          "y": 152
+        },
+        "qr": "GORGONA-03-GAMBOA",
+        "coleccionada_por_defecto": false
+      }
+    },
+    {
+      "id": "miraflores",
+      "serie": "ejemplo",
+      "nombre": {
+        "es": "Esclusas de Miraflores",
+        "en": "Miraflores Locks"
+      },
+      "descripcion": {
+        "es": "Compuertas dobles que elevan o descienden los barcos 16,5 metros en dos etapas entre el nivel del Pacífico y el lago Miraflores camino hacia el corte Culebra.",
+        "en": "Twin lock chambers raising or lowering ships 16.5 meters in two stages between Pacific sea level and Miraflores Lake toward Culebra Cut."
+      },
+      "coordenadas": {
+        "lat": 8.9971,
+        "lon": -79.5911
+      },
+      "radio_m": 250,
+      "designacion_oficial": null,
+      "fuentes": [],
+      "estado": "desconocido",
+      "ultima_verificacion": null,
+      "verificado_por": "",
+      "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
+      "arte": {
+        "archivo": "js/stamps.js#miraflores",
+        "tipo": "provisional-ia",
+        "credito": "Ilustración provisional generada con IA"
+      },
+      "presentacion": {
+        "codigo": "04 · CANAL",
+        "titulo_estampilla": "MIRAFLORES",
+        "matasellos": "MIRAFLORES",
+        "sector": {
+          "es": "Vertiente del Pacífico",
+          "en": "Pacific side locks"
+        },
+        "etiqueta": {
+          "es": "Dos cámaras · 16,5 metros",
+          "en": "Two chambers · 16.5 meters"
+        },
+        "como_llegar": {
+          "es": "Desbloqueo desde la terraza de visitantes o mediante QR en la salida de la galería.",
+          "en": "Unlocks from the visitor observation deck or via the gallery exit QR plaque."
+        },
+        "mapa": {
+          "x": 244,
+          "y": 214
+        },
+        "qr": "GORGONA-04-MIRAFLORES",
+        "coleccionada_por_defecto": false
+      }
+    },
+    {
+      "id": "plaza-independencia",
+      "serie": "ejemplo",
+      "nombre": {
+        "es": "Plaza de la Independencia",
+        "en": "Independence Square"
+      },
+      "descripcion": {
+        "es": "Plaza central de San Felipe donde se leyó el Acta de Independencia de 1903. La rodean la Catedral Basílica Santa María la Antigua y el Museo del Canal Interoceánico.",
+        "en": "Central square of San Felipe where the 1903 Act of Independence was proclaimed, framed by the Metropolitan Cathedral and the Panama Canal Museum."
+      },
+      "coordenadas": {
+        "lat": 8.9525,
+        "lon": -79.5347
+      },
+      "radio_m": 250,
+      "designacion_oficial": null,
+      "fuentes": [],
+      "estado": "desconocido",
+      "ultima_verificacion": null,
+      "verificado_por": "",
+      "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
+      "arte": {
+        "archivo": "js/stamps.js#plaza-independencia",
+        "tipo": "provisional-ia",
+        "credito": "Ilustración provisional generada con IA"
+      },
+      "presentacion": {
+        "codigo": "05 · SAN FELIPE",
+        "titulo_estampilla": "PLAZA INDEPENDENCIA",
+        "matasellos": "SAN FELIPE · 1903",
+        "sector": {
+          "es": "Casco Antiguo · Plaza Mayor",
+          "en": "Old Quarter · Main Square"
+        },
+        "etiqueta": {
+          "es": "Catedral y Museo del Canal",
+          "en": "Cathedral & Canal Museum"
+        },
+        "como_llegar": {
+          "es": "Cielo abierto en el centro de la plaza; el GPS suele fijarse en menos de 15 metros.",
+          "en": "Open sky at the center of the square; browser GPS usually locks within 15 meters."
+        },
+        "mapa": {
+          "x": 274,
+          "y": 272
+        },
+        "qr": "GORGONA-05-PLAZA",
+        "coleccionada_por_defecto": false
+      }
+    },
+    {
+      "id": "arco-chato",
+      "serie": "ejemplo",
+      "nombre": {
+        "es": "Arco Chato",
+        "en": "Arco Chato"
+      },
+      "descripcion": {
+        "es": "Arco rebajado de ladrillo en las ruinas del convento de Santo Domingo. Su estabilidad durante siglos se citó en debates del Canal como prueba de baja sismicidad en el istmo.",
+        "en": "Flat brick arch standing in the ruins of Santo Domingo Convent. Its survival over centuries was cited during Canal debates as evidence of Panama’s seismic stability."
+      },
+      "coordenadas": {
+        "lat": 8.9517,
+        "lon": -79.5334
+      },
+      "radio_m": 250,
+      "designacion_oficial": null,
+      "fuentes": [],
+      "estado": "desconocido",
+      "ultima_verificacion": null,
+      "verificado_por": "",
+      "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
+      "arte": {
+        "archivo": "js/stamps.js#arco-chato",
+        "tipo": "provisional-ia",
+        "credito": "Ilustración provisional generada con IA"
+      },
+      "presentacion": {
+        "codigo": "06 · SAN FELIPE",
+        "titulo_estampilla": "ARCO CHATO",
+        "matasellos": "ARCO CHATO",
+        "sector": {
+          "es": "Convento de Santo Domingo",
+          "en": "Santo Domingo Convent"
+        },
+        "etiqueta": {
+          "es": "El arco plano de ladrillo",
+          "en": "The flat brick arch"
+        },
+        "como_llegar": {
+          "es": "Entre muros coloniales la señal rebota; escanea el QR en el atrio si el GPS tarda.",
+          "en": "Colonial masonry causes multipath drift; scan the courtyard QR if GPS hesitates."
+        },
+        "mapa": {
+          "x": 294,
+          "y": 288
+        },
+        "qr": "GORGONA-06-ARCO",
+        "coleccionada_por_defecto": false
+      }
+    },
+    {
+      "id": "las-bovedas",
+      "serie": "ejemplo",
+      "nombre": {
+        "es": "Plaza de Francia y Las Bóvedas",
+        "en": "Plaza de Francia & Las Bóvedas"
+      },
+      "descripcion": {
+        "es": "Antiguas bóvedas defensivas y paseo sobre la muralla del extremo sur del Casco, dedicados a la historia del primer intento francés por abrir el canal interoceánico.",
+        "en": "Historic vaulted fortifications and seawall promenade at the southern tip of Casco Antiguo, honoring the early French Canal pioneers."
+      },
+      "coordenadas": {
+        "lat": 8.9497,
+        "lon": -79.532
+      },
+      "radio_m": 250,
+      "designacion_oficial": null,
+      "fuentes": [],
+      "estado": "desconocido",
+      "ultima_verificacion": null,
+      "verificado_por": "",
+      "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
+      "arte": {
+        "archivo": "js/stamps.js#las-bovedas",
+        "tipo": "provisional-ia",
+        "credito": "Ilustración provisional generada con IA"
+      },
+      "presentacion": {
+        "codigo": "07 · SAN FELIPE",
+        "titulo_estampilla": "LAS BÓVEDAS",
+        "matasellos": "PLAZA DE FRANCIA",
+        "sector": {
+          "es": "Baluarte de Chiriquí",
+          "en": "Chiriquí Bastion"
+        },
+        "etiqueta": {
+          "es": "Muralla sobre la bahía",
+          "en": "Seawall over the bay"
+        },
+        "como_llegar": {
+          "es": "Sube al paseo superior de la muralla para vista despejada hacia la entrada del Canal.",
+          "en": "Walk up to the upper seawall promenade for an unobstructed view of the Canal entrance."
+        },
+        "mapa": {
+          "x": 312,
+          "y": 312
+        },
+        "qr": "GORGONA-07-BOVEDAS",
+        "coleccionada_por_defecto": false
+      }
+    },
+    {
+      "id": "panama-viejo",
+      "serie": "ejemplo",
+      "nombre": {
+        "es": "Torre de Panamá Viejo",
+        "en": "Panamá Viejo Tower"
+      },
+      "descripcion": {
+        "es": "Campanario de piedra de la catedral levantada entre 1619 y 1626 en el emplazamiento original de la ciudad fundada en 1519, primer asentamiento europeo en el Pacífico americano.",
+        "en": "Stone bell tower of the cathedral built between 1619 and 1626 in the original city founded in 1519, the first European settlement on the American Pacific."
+      },
+      "coordenadas": {
+        "lat": 9.0069,
+        "lon": -79.4852
+      },
+      "radio_m": 250,
+      "designacion_oficial": null,
+      "fuentes": [],
+      "estado": "desconocido",
+      "ultima_verificacion": null,
+      "verificado_por": "",
+      "notas": "Lugar de ejemplo de la primera versión de la demo. Faltan fuentes: las coordenadas y los datos vienen de docs/03-investigacion-y-fuentes.md y no se han contrastado con una fuente oficial.",
+      "arte": {
+        "archivo": "js/stamps.js#panama-viejo",
+        "tipo": "provisional-ia",
+        "credito": "Ilustración provisional generada con IA"
+      },
+      "presentacion": {
+        "codigo": "08 · CIUDAD",
+        "titulo_estampilla": "PANAMÁ VIEJO",
+        "matasellos": "PANAMÁ VIEJO",
+        "sector": {
+          "es": "Conjunto Monumental · 1519",
+          "en": "Monumental Site · 1519"
+        },
+        "etiqueta": {
+          "es": "Campanario de 1619–1626",
+          "en": "Bell tower · 1619–1626"
+        },
+        "como_llegar": {
+          "es": "El sello se activa al pie de la torre de la catedral o con el QR en la taquilla del sitio.",
+          "en": "Activates at the foot of the cathedral tower or via the ticket-office QR backup."
+        },
+        "mapa": {
+          "x": 342,
+          "y": 224
+        },
+        "qr": "GORGONA-08-PVIEJO",
+        "coleccionada_por_defecto": false
+      }
+    },
+    {
+      "id": "ruta-001-san-lorenzo",
+      "serie": "ruta-colonial-transistmica",
+      "nombre": {
+        "es": "Castillo de San Lorenzo",
+        "en": "Castle of San Lorenzo"
+      },
+      "descripcion": {
+        "es": "Fortaleza sobre un acantilado en la desembocadura del río Chagres, en la costa del Caribe. Vigilaba la entrada fluvial a la ruta que cruzaba el istmo hacia el Pacífico, por donde pasaban mercancías y personas entre España y sus colonias. Fue reconstruida varias veces entre los siglos XVI y XVIII. Es el componente 001 de la Ruta Colonial Transístmica, inscrita por la UNESCO en 2025, con 24,72 hectáreas protegidas y una amplia zona de amortiguamiento.",
+        "en": "Fortress on a cliff at the mouth of the Chagres River, on the Caribbean coast. It guarded the river entrance to the route that crossed the isthmus to the Pacific, carrying goods and people between Spain and its colonies. It was rebuilt several times between the 16th and 18th centuries. It is component 001 of the Colonial Transisthmian Route, inscribed by UNESCO in 2025, with 24.72 protected hectares and a wide buffer zone."
+      },
+      "coordenadas": {
+        "lat": 9.323172,
+        "lon": -79.999775
+      },
+      "radio_m": 200,
+      "designacion_oficial": {
+        "tipo": "Patrimonio Mundial de la UNESCO",
+        "codigo": "1582rev-001",
+        "nombre": {
+          "es": "Componente 001 de la Ruta Colonial Transístmica de Panamá",
+          "en": "Component part 001 of the Colonial Transisthmian Route of Panamá"
+        },
+        "url": "https://whc.unesco.org/en/list/1582/maps/"
+      },
+      "fuentes": [
+        {
+          "titulo": "UNESCO, The Colonial Transisthmian Route of Panamá, datos geográficos de los componentes",
+          "url": "https://whc.unesco.org/en/list/1582/maps/",
+          "consultado": "2026-12-09"
+        },
+        {
+          "titulo": "UNESCO, The Colonial Transisthmian Route of Panamá (descripción y Valor Universal Excepcional)",
+          "url": "https://whc.unesco.org/en/list/1582/",
+          "consultado": "2026-12-09"
+        },
+        {
+          "titulo": "UNESCO, Decisión 47 COM 8B.33 (inscripción, 2025)",
+          "url": "https://whc.unesco.org/en/decisions/8967",
+          "consultado": "2026-12-09"
+        },
+        {
+          "titulo": "La Estrella de Panamá, \"Orígenes del castillo de San Lorenzo y del poblado de Chagres\" (prensa, no oficial)",
+          "url": "https://www.laestrella.com.pa/vida-y-cultura/ciencia/origenes-castillo-san-lorenzo-poblado-OFLE486967",
+          "consultado": "2026-12-09"
+        }
+      ],
+      "estado": "desconocido",
+      "ultima_verificacion": "2026-12-09",
+      "verificado_por": "Investigación de escritorio (fuentes UNESCO), sin visita de campo",
+      "notas": "Coordenadas: punto de referencia del componente publicado por UNESCO, no necesariamente la entrada para visitantes. Estado de visita: pendiente de confirmar con una fuente oficial vigente. Las fechas de construcción varían entre fuentes de prensa; la descripción no da años exactos. Falta una fuente de MiCultura sobre horario y estado del centro de visitantes.",
+      "arte": {
+        "archivo": "",
+        "tipo": "",
+        "credito": ""
+      },
+      "presentacion": {
+        "codigo": "001 · COLÓN",
+        "titulo_estampilla": "SAN LORENZO",
+        "matasellos": "SAN LORENZO · CHAGRES",
+        "sector": {
+          "es": "Desembocadura del Chagres",
+          "en": "Mouth of the Chagres"
+        },
+        "etiqueta": {
+          "es": "Fortaleza sobre el Caribe",
+          "en": "Fortress over the Caribbean"
+        },
+        "como_llegar": {
+          "es": "Punto de referencia oficial del componente. El punto exacto de llegada y el QR de respaldo se definirán con la autoridad del sitio.",
+          "en": "Official reference point of the component. The exact arrival point and backup QR will be defined with the site authority."
+        },
+        "mapa": {
+          "x": 28,
+          "y": 22
+        },
+        "qr": "RUTA-001-SANLORENZO",
+        "coleccionada_por_defecto": false
+      }
+    },
+    {
+      "id": "ruta-002-camino-de-cruces-1",
+      "serie": "ruta-colonial-transistmica",
+      "nombre": {
+        "es": "Camino de Cruces, sección 1",
+        "en": "Camino de Cruces, Section 1"
+      },
+      "descripcion": {
+        "es": "Sección 1 del Camino de Cruces, uno de los itinerarios coloniales para cruzar el istmo entre el mar Caribe y el océano Pacífico. La UNESCO lo describe como antecedente directo del ferrocarril de Panamá del siglo XIX y del Canal, abierto en 1914. Es el componente 002 de la Ruta Colonial Transístmica, con 508,38 hectáreas, y su protección depende de las leyes de los parques nacionales y áreas protegidas donde se encuentra el camino.",
+        "en": "Section 1 of the Camino de Cruces, one of the colonial itineraries used to cross the isthmus between the Caribbean Sea and the Pacific Ocean. UNESCO describes it as the direct forerunner of the 19th-century Panama Railroad and of the Canal, opened in 1914. It is component 002 of the Colonial Transisthmian Route, covering 508.38 hectares, and its protection rests on the laws of the national parks and protected areas the road crosses."
+      },
+      "coordenadas": {
+        "lat": 9.294958,
+        "lon": -79.971678
+      },
+      "radio_m": 300,
+      "designacion_oficial": {
+        "tipo": "Patrimonio Mundial de la UNESCO",
+        "codigo": "1582rev-002",
+        "nombre": {
+          "es": "Componente 002 de la Ruta Colonial Transístmica de Panamá",
+          "en": "Component part 002 of the Colonial Transisthmian Route of Panamá"
+        },
+        "url": "https://whc.unesco.org/en/list/1582/maps/"
+      },
+      "fuentes": [
+        {
+          "titulo": "UNESCO, The Colonial Transisthmian Route of Panamá, datos geográficos de los componentes",
+          "url": "https://whc.unesco.org/en/list/1582/maps/",
+          "consultado": "2026-12-09"
+        },
+        {
+          "titulo": "UNESCO, The Colonial Transisthmian Route of Panamá (descripción y Valor Universal Excepcional)",
+          "url": "https://whc.unesco.org/en/list/1582/",
+          "consultado": "2026-12-09"
+        },
+        {
+          "titulo": "UNESCO, Decisión 47 COM 8B.33 (inscripción, 2025)",
+          "url": "https://whc.unesco.org/en/decisions/8967",
+          "consultado": "2026-12-09"
+        }
+      ],
+      "estado": "desconocido",
+      "ultima_verificacion": "2026-12-09",
+      "verificado_por": "Investigación de escritorio (fuentes UNESCO), sin visita de campo",
+      "notas": "Coordenadas: punto de referencia del componente publicado por UNESCO, no necesariamente la entrada para visitantes. Estado de visita: pendiente de confirmar con una fuente oficial vigente. La UNESCO publica este componente solo como \"Camino de Cruces Section 1\"; no encontré en una fuente oficial un nombre geográfico propio para la sección ni en qué parque queda exactamente: pendiente de revisar el expediente de nominación (documento 219137). El punto es el centro de un tramo de sendero, no sirve como geocerca de llegada hasta definir un acceso.",
+      "arte": {
+        "archivo": "",
+        "tipo": "",
+        "credito": ""
+      },
+      "presentacion": {
+        "codigo": "002 · CRUCES",
+        "titulo_estampilla": "CAMINO DE CRUCES",
+        "matasellos": "CRUCES · SECCIÓN 1",
+        "sector": {
+          "es": "Camino de Cruces",
+          "en": "Camino de Cruces"
+        },
+        "etiqueta": {
+          "es": "Sección 1 del camino colonial",
+          "en": "Section 1 of the colonial road"
+        },
+        "como_llegar": {
+          "es": "Punto de referencia oficial del componente. El punto exacto de llegada y el QR de respaldo se definirán con la autoridad del sitio.",
+          "en": "Official reference point of the component. The exact arrival point and backup QR will be defined with the site authority."
+        },
+        "mapa": {
+          "x": 52,
+          "y": 38
+        },
+        "qr": "RUTA-002-CRUCES1",
+        "coleccionada_por_defecto": false
+      }
+    },
+    {
+      "id": "ruta-003-camino-de-cruces-2",
+      "serie": "ruta-colonial-transistmica",
+      "nombre": {
+        "es": "Camino de Cruces, sección 2",
+        "en": "Camino de Cruces, Section 2"
+      },
+      "descripcion": {
+        "es": "Sección 2 del Camino de Cruces, uno de los itinerarios coloniales para cruzar el istmo entre el mar Caribe y el océano Pacífico. La UNESCO lo describe como antecedente directo del ferrocarril de Panamá del siglo XIX y del Canal, abierto en 1914. Es el componente 003 de la Ruta Colonial Transístmica, con 103,13 hectáreas, y su protección depende de las leyes de los parques nacionales y áreas protegidas donde se encuentra el camino.",
+        "en": "Section 2 of the Camino de Cruces, one of the colonial itineraries used to cross the isthmus between the Caribbean Sea and the Pacific Ocean. UNESCO describes it as the direct forerunner of the 19th-century Panama Railroad and of the Canal, opened in 1914. It is component 003 of the Colonial Transisthmian Route, covering 103.13 hectares, and its protection rests on the laws of the national parks and protected areas the road crosses."
+      },
+      "coordenadas": {
+        "lat": 9.084406,
+        "lon": -79.604625
+      },
+      "radio_m": 300,
+      "designacion_oficial": {
+        "tipo": "Patrimonio Mundial de la UNESCO",
+        "codigo": "1582rev-003",
+        "nombre": {
+          "es": "Componente 003 de la Ruta Colonial Transístmica de Panamá",
+          "en": "Component part 003 of the Colonial Transisthmian Route of Panamá"
+        },
+        "url": "https://whc.unesco.org/en/list/1582/maps/"
+      },
+      "fuentes": [
+        {
+          "titulo": "UNESCO, The Colonial Transisthmian Route of Panamá, datos geográficos de los componentes",
+          "url": "https://whc.unesco.org/en/list/1582/maps/",
+          "consultado": "2026-12-09"
+        },
+        {
+          "titulo": "UNESCO, The Colonial Transisthmian Route of Panamá (descripción y Valor Universal Excepcional)",
+          "url": "https://whc.unesco.org/en/list/1582/",
+          "consultado": "2026-12-09"
+        },
+        {
+          "titulo": "UNESCO, Decisión 47 COM 8B.33 (inscripción, 2025)",
+          "url": "https://whc.unesco.org/en/decisions/8967",
+          "consultado": "2026-12-09"
+        }
+      ],
+      "estado": "desconocido",
+      "ultima_verificacion": "2026-12-09",
+      "verificado_por": "Investigación de escritorio (fuentes UNESCO), sin visita de campo",
+      "notas": "Coordenadas: punto de referencia del componente publicado por UNESCO, no necesariamente la entrada para visitantes. Estado de visita: pendiente de confirmar con una fuente oficial vigente. La UNESCO publica este componente solo como \"Camino de Cruces Section 2\"; no encontré en una fuente oficial un nombre geográfico propio para la sección ni en qué parque queda exactamente: pendiente de revisar el expediente de nominación (documento 219137). El punto es el centro de un tramo de sendero, no sirve como geocerca de llegada hasta definir un acceso.",
+      "arte": {
+        "archivo": "",
+        "tipo": "",
+        "credito": ""
+      },
+      "presentacion": {
+        "codigo": "003 · CRUCES",
+        "titulo_estampilla": "CAMINO DE CRUCES",
+        "matasellos": "CRUCES · SECCIÓN 2",
+        "sector": {
+          "es": "Camino de Cruces",
+          "en": "Camino de Cruces"
+        },
+        "etiqueta": {
+          "es": "Sección 2 del camino colonial",
+          "en": "Section 2 of the colonial road"
+        },
+        "como_llegar": {
+          "es": "Punto de referencia oficial del componente. El punto exacto de llegada y el QR de respaldo se definirán con la autoridad del sitio.",
+          "en": "Official reference point of the component. The exact arrival point and backup QR will be defined with the site authority."
+        },
+        "mapa": {
+          "x": 230,
+          "y": 170
+        },
+        "qr": "RUTA-003-CRUCES2",
+        "coleccionada_por_defecto": false
+      }
+    },
+    {
+      "id": "ruta-004-camino-de-cruces-3",
+      "serie": "ruta-colonial-transistmica",
+      "nombre": {
+        "es": "Camino de Cruces, sección 3",
+        "en": "Camino de Cruces, Section 3"
+      },
+      "descripcion": {
+        "es": "Sección 3 del Camino de Cruces, uno de los itinerarios coloniales para cruzar el istmo entre el mar Caribe y el océano Pacífico. La UNESCO lo describe como antecedente directo del ferrocarril de Panamá del siglo XIX y del Canal, abierto en 1914. Es el componente 004 de la Ruta Colonial Transístmica, con 2,95 hectáreas, y su protección depende de las leyes de los parques nacionales y áreas protegidas donde se encuentra el camino.",
+        "en": "Section 3 of the Camino de Cruces, one of the colonial itineraries used to cross the isthmus between the Caribbean Sea and the Pacific Ocean. UNESCO describes it as the direct forerunner of the 19th-century Panama Railroad and of the Canal, opened in 1914. It is component 004 of the Colonial Transisthmian Route, covering 2.95 hectares, and its protection rests on the laws of the national parks and protected areas the road crosses."
+      },
+      "coordenadas": {
+        "lat": 9.015614,
+        "lon": -79.575897
+      },
+      "radio_m": 300,
+      "designacion_oficial": {
+        "tipo": "Patrimonio Mundial de la UNESCO",
+        "codigo": "1582rev-004",
+        "nombre": {
+          "es": "Componente 004 de la Ruta Colonial Transístmica de Panamá",
+          "en": "Component part 004 of the Colonial Transisthmian Route of Panamá"
+        },
+        "url": "https://whc.unesco.org/en/list/1582/maps/"
+      },
+      "fuentes": [
+        {
+          "titulo": "UNESCO, The Colonial Transisthmian Route of Panamá, datos geográficos de los componentes",
+          "url": "https://whc.unesco.org/en/list/1582/maps/",
+          "consultado": "2026-12-09"
+        },
+        {
+          "titulo": "UNESCO, The Colonial Transisthmian Route of Panamá (descripción y Valor Universal Excepcional)",
+          "url": "https://whc.unesco.org/en/list/1582/",
+          "consultado": "2026-12-09"
+        },
+        {
+          "titulo": "UNESCO, Decisión 47 COM 8B.33 (inscripción, 2025)",
+          "url": "https://whc.unesco.org/en/decisions/8967",
+          "consultado": "2026-12-09"
+        }
+      ],
+      "estado": "desconocido",
+      "ultima_verificacion": "2026-12-09",
+      "verificado_por": "Investigación de escritorio (fuentes UNESCO), sin visita de campo",
+      "notas": "Coordenadas: punto de referencia del componente publicado por UNESCO, no necesariamente la entrada para visitantes. Estado de visita: pendiente de confirmar con una fuente oficial vigente. La UNESCO publica este componente solo como \"Camino de Cruces Section 3\"; no encontré en una fuente oficial un nombre geográfico propio para la sección ni en qué parque queda exactamente: pendiente de revisar el expediente de nominación (documento 219137). El punto es el centro de un tramo de sendero, no sirve como geocerca de llegada hasta definir un acceso.",
+      "arte": {
+        "archivo": "",
+        "tipo": "",
+        "credito": ""
+      },
+      "presentacion": {
+        "codigo": "004 · CRUCES",
+        "titulo_estampilla": "CAMINO DE CRUCES",
+        "matasellos": "CRUCES · SECCIÓN 3",
+        "sector": {
+          "es": "Camino de Cruces",
+          "en": "Camino de Cruces"
+        },
+        "etiqueta": {
+          "es": "Sección 3 del camino colonial",
+          "en": "Section 3 of the colonial road"
+        },
+        "como_llegar": {
+          "es": "Punto de referencia oficial del componente. El punto exacto de llegada y el QR de respaldo se definirán con la autoridad del sitio.",
+          "en": "Official reference point of the component. The exact arrival point and backup QR will be defined with the site authority."
+        },
+        "mapa": {
+          "x": 262,
+          "y": 198
+        },
+        "qr": "RUTA-004-CRUCES3",
+        "coleccionada_por_defecto": false
+      }
+    },
+    {
+      "id": "ruta-005-panama-viejo",
+      "serie": "ruta-colonial-transistmica",
+      "nombre": {
+        "es": "Sitio Arqueológico de Panamá Viejo",
+        "en": "Archaeological Site of Panamá Viejo"
+      },
+      "descripcion": {
+        "es": "Restos de la primera ciudad de Panamá, fundada en 1519 en la costa del Pacífico y abandonada tras el ataque del pirata Henry Morgan en 1671. Hoy se recorren las ruinas de la catedral, con su torre, y de otros edificios coloniales. La UNESCO lo incluye como componente 005 de la Ruta Colonial Transístmica, con 28,7 hectáreas, y advierte que los edificios altos cercanos afectan las vistas del sitio.",
+        "en": "Remains of the first Panama City, founded in 1519 on the Pacific coast and abandoned after the attack by the pirate Henry Morgan in 1671. Visitors walk among the ruins of the cathedral, with its tower, and of other colonial buildings. UNESCO includes it as component 005 of the Colonial Transisthmian Route, covering 28.7 hectares, and notes that nearby high-rise buildings affect the views of the site."
+      },
+      "coordenadas": {
+        "lat": 9.006658,
+        "lon": -79.485272
+      },
+      "radio_m": 300,
+      "designacion_oficial": {
+        "tipo": "Patrimonio Mundial de la UNESCO",
+        "codigo": "1582rev-005",
+        "nombre": {
+          "es": "Componente 005 de la Ruta Colonial Transístmica de Panamá",
+          "en": "Component part 005 of the Colonial Transisthmian Route of Panamá"
+        },
+        "url": "https://whc.unesco.org/en/list/1582/maps/"
+      },
+      "fuentes": [
+        {
+          "titulo": "UNESCO, The Colonial Transisthmian Route of Panamá, datos geográficos de los componentes",
+          "url": "https://whc.unesco.org/en/list/1582/maps/",
+          "consultado": "2026-12-09"
+        },
+        {
+          "titulo": "UNESCO, The Colonial Transisthmian Route of Panamá (descripción y Valor Universal Excepcional)",
+          "url": "https://whc.unesco.org/en/list/1582/",
+          "consultado": "2026-12-09"
+        },
+        {
+          "titulo": "UNESCO, Decisión 47 COM 8B.33 (inscripción, 2025)",
+          "url": "https://whc.unesco.org/en/decisions/8967",
+          "consultado": "2026-12-09"
+        },
+        {
+          "titulo": "Prensa Latina, \"Recuerdan 505 años de fundado Panamá Viejo\" (prensa, no oficial)",
+          "url": "https://www.prensa-latina.cu/2024/08/15/recuerdan-505-anos-de-fundado-panama-viejo/",
+          "consultado": "2026-12-09"
+        }
+      ],
+      "estado": "desconocido",
+      "ultima_verificacion": "2026-12-09",
+      "verificado_por": "Investigación de escritorio (fuentes UNESCO), sin visita de campo",
+      "notas": "Coordenadas: punto de referencia del componente publicado por UNESCO, no necesariamente la entrada para visitantes. Estado de visita: pendiente de confirmar con una fuente oficial vigente. Las fechas 1519 y 1671 vienen de prensa; falta confirmarlas con el Patronato Panamá Viejo, cuyo sitio no pude consultar.",
+      "arte": {
+        "archivo": "",
+        "tipo": "",
+        "credito": ""
+      },
+      "presentacion": {
+        "codigo": "005 · CIUDAD",
+        "titulo_estampilla": "PANAMÁ VIEJO",
+        "matasellos": "PANAMÁ VIEJO · 1519",
+        "sector": {
+          "es": "Conjunto arqueológico",
+          "en": "Archaeological site"
+        },
+        "etiqueta": {
+          "es": "La primera ciudad",
+          "en": "The first city"
+        },
+        "como_llegar": {
+          "es": "Punto de referencia oficial del componente. El punto exacto de llegada y el QR de respaldo se definirán con la autoridad del sitio.",
+          "en": "Official reference point of the component. The exact arrival point and backup QR will be defined with the site authority."
+        },
+        "mapa": {
+          "x": 336,
+          "y": 236
+        },
+        "qr": "RUTA-005-PVIEJO",
+        "coleccionada_por_defecto": false
+      }
+    },
+    {
+      "id": "ruta-006-casco-antiguo",
+      "serie": "ruta-colonial-transistmica",
+      "nombre": {
+        "es": "Distrito Histórico de Panamá (Casco Antiguo)",
+        "en": "Historic District of Panamá (Casco Antiguo)"
+      },
+      "descripcion": {
+        "es": "La segunda ciudad de Panamá, trasladada en 1673 a una pequeña península rodeada de arrecifes que podía amurallarse. Sus calles conservan iglesias, plazas, conventos y casas de distintas épocas. Es el componente 006 de la Ruta Colonial Transístmica, con 22 hectáreas. La UNESCO señala que la Cinta Costera alteró su entorno y que el desarrollo urbano presiona al distrito, aunque su tejido histórico sigue en pie.",
+        "en": "The second Panama City, moved in 1673 to a small peninsula surrounded by reefs that could be walled. Its streets keep churches, squares, convents and houses from different periods. It is component 006 of the Colonial Transisthmian Route, covering 22 hectares. UNESCO notes that the Cinta Costera altered its setting and that urban development puts pressure on the district, although its historic fabric still stands."
+      },
+      "coordenadas": {
+        "lat": 8.952431,
+        "lon": -79.534742
+      },
+      "radio_m": 400,
+      "designacion_oficial": {
+        "tipo": "Patrimonio Mundial de la UNESCO",
+        "codigo": "1582rev-006",
+        "nombre": {
+          "es": "Componente 006 de la Ruta Colonial Transístmica de Panamá",
+          "en": "Component part 006 of the Colonial Transisthmian Route of Panamá"
+        },
+        "url": "https://whc.unesco.org/en/list/1582/maps/"
+      },
+      "fuentes": [
+        {
+          "titulo": "UNESCO, The Colonial Transisthmian Route of Panamá, datos geográficos de los componentes",
+          "url": "https://whc.unesco.org/en/list/1582/maps/",
+          "consultado": "2026-12-09"
+        },
+        {
+          "titulo": "UNESCO, The Colonial Transisthmian Route of Panamá (descripción y Valor Universal Excepcional)",
+          "url": "https://whc.unesco.org/en/list/1582/",
+          "consultado": "2026-12-09"
+        },
+        {
+          "titulo": "UNESCO, Decisión 47 COM 8B.33 (inscripción, 2025)",
+          "url": "https://whc.unesco.org/en/decisions/8967",
+          "consultado": "2026-12-09"
+        },
+        {
+          "titulo": "Bloomberg Línea, \"Qué se celebra y por qué el 15 de agosto marcó a la Panamá de hoy\" (prensa, no oficial)",
+          "url": "https://www.bloomberglinea.com/latinoamerica/panama/que-se-celebra-y-por-que-el-15-de-agosto-marco-a-la-panama-de-hoy/",
+          "consultado": "2026-12-09"
+        }
+      ],
+      "estado": "desconocido",
+      "ultima_verificacion": "2026-12-09",
+      "verificado_por": "Investigación de escritorio (fuentes UNESCO), sin visita de campo",
+      "notas": "Coordenadas: punto de referencia del componente publicado por UNESCO, no necesariamente la entrada para visitantes. Estado de visita: pendiente de confirmar con una fuente oficial vigente. El año 1673 viene de prensa; falta una fuente oficial panameña (Oficina del Casco Antiguo o MiCultura).",
+      "arte": {
+        "archivo": "",
+        "tipo": "",
+        "credito": ""
+      },
+      "presentacion": {
+        "codigo": "006 · SAN FELIPE",
+        "titulo_estampilla": "CASCO ANTIGUO",
+        "matasellos": "SAN FELIPE · 1673",
+        "sector": {
+          "es": "Distrito histórico",
+          "en": "Historic district"
+        },
+        "etiqueta": {
+          "es": "La ciudad amurallada",
+          "en": "The walled city"
+        },
+        "como_llegar": {
+          "es": "Punto de referencia oficial del componente. El punto exacto de llegada y el QR de respaldo se definirán con la autoridad del sitio.",
+          "en": "Official reference point of the component. The exact arrival point and backup QR will be defined with the site authority."
+        },
+        "mapa": {
+          "x": 282,
+          "y": 262
+        },
+        "qr": "RUTA-006-CASCO",
+        "coleccionada_por_defecto": false
+      }
+    }
+  ]
+}

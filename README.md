@@ -63,6 +63,8 @@ Una app que te manda a un lugar no puede inventarse el lugar. Cada dato que la a
 
 Todo eso vive en [docs/03 · Investigación y fuentes](docs/03-investigacion-y-fuentes.md), con la fecha de consulta de cada fuente y las coordenadas de cada parada tomadas de OpenStreetMap.
 
+Los lugares y las series también son datos, no código. Viven en `contenido/` como JSON, con sus fuentes, su designación oficial, su estado de visita y la fecha de su última verificación, y un validador sin dependencias revisa que cumplan el modelo (`node scripts/validar-contenido.mjs`). La primera serie con criterio externo es la Ruta Colonial Transístmica: los seis componentes que la UNESCO inscribió como Patrimonio Mundial en 2025. Los ocho lugares anteriores quedaron en una serie de ejemplo, marcados como pendientes de fuentes. El modelo, la política de curaduría y cómo agregar una parada están en [CONTENIDO](docs/CONTENIDO.md).
+
 ## Identidad
 
 <table>
@@ -100,7 +102,9 @@ assets/logo/              wordmark e ícono finales, en SVG y PNG
 assets/estampillas/       las estampillas del Pliego 01 (SVG maestro, PNG a color y PNG en línea)
 assets/readme/            imágenes de este README
 docs/                     concepto, identidad, investigación y decisiones
+contenido/               series y paradas en JSON, con fuentes y estado
 herramientas/vectorizar/  scripts del logo (separación de tintas) y de montaje de estampillas
+scripts/                  validador del contenido y sus pruebas
 ```
 
 ## Documentación
@@ -109,6 +113,7 @@ herramientas/vectorizar/  scripts del logo (separación de tintas) y de montaje 
 - [02 · Identidad de marca](docs/02-identidad-de-marca.md): nombre, wordmark, ícono y paleta, con los retoques y sus razones.
 - [03 · Investigación y fuentes](docs/03-investigacion-y-fuentes.md): cada dato con su fuente y su nivel de certeza, y los candidatos de pliego.
 - [04 · Decisiones y descartes](docs/04-decisiones-y-descartes.md): qué se probó, qué se descartó y por qué.
+- [Contenido como datos](docs/CONTENIDO.md): el modelo de series y paradas, la política de curaduría y el validador.
 
 ## Sobre el proyecto
 
