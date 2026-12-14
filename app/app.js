@@ -22,8 +22,57 @@ const TEXTOS = {
     porConseguir: 'Por conseguir',
     comoSellar: (r) => `Se sella por GPS a menos de ${r} m del punto del lugar, o con su código QR.`,
     yaLlegue: 'Ya llegué',
+    sellarAqui: 'Sellar aquí',
+    cerrar: 'Cerrar',
+    buscandoGps: 'Buscando GPS',
+    sinUbicacion: 'Sin ubicación',
+    buscandote: 'Buscándote…',
+    noTeUbicamos: 'No te ubicamos.',
+    buscandoTexto: 'Pidiendo tu ubicación al teléfono. Solo se usa aquí, para medir la distancia: no se guarda ni se envía.',
+    textoSinUbicacion: (e) =>
+      e === 'denegado'
+        ? 'No diste permiso de ubicación. Puedes activarlo en el navegador o sellar con el código QR del lugar.'
+        : e === 'sin-gps'
+          ? 'Este navegador no da ubicación. Puedes sellar con el código QR del lugar.'
+          : 'El GPS no respondió. Pasa bajo techo o con mala señal; el código QR del lugar vale igual.',
+    usarQr: 'Código QR',
+    elegirEnMapa: 'Elegir en el mapa',
+    yaSellada: 'Ya sellada',
+    codigoValido: 'Código válido',
+    a: (m) => `A ${m}`,
+    tuEstampilla: 'Tu estampilla de',
+    codigoPara: 'Código leído en',
+    llegaste: 'Llegaste a',
+    demoPara: 'Sello de prueba en',
+    vasASellar: 'Para sellar',
+    selladaTitulo: 'Sellada.',
+    yaLaTienes: 'Ya la tienes.',
+    yaEsTuya: (n, c) => `${n} ya es tuya: ${c}.`,
+    desde: (c) => `La sellaste el ${c}.`,
+    faltanSerie: (k, s) => (k === 0 ? `Cerraste la serie ${s}.` : `Te ${k === 1 ? 'falta' : 'faltan'} ${k} para cerrar la serie ${s}.`),
+    notaSelloDemo: 'Sellada en modo demo: no se comprobó que estuvieras en el lugar.',
+    verla: 'Verla',
+    mantener: 'Mantén presionado para sellar',
+    notaModoDemo: 'Modo demo: no se comprueba que estés en el lugar y el sello queda marcado como demo.',
+    lejos: (r, d) => `Estás a ${d}. El sello se abre a menos de ${r} m del lugar.`,
+    selloDemo: 'Sellar en demo',
+    selloPorCodigo: 'Sello por código',
+    buscaLetrero: 'Busca el letrero<br>con el código.',
+    vistaCamara: 'Vista de la cámara',
+    gpsNoTeEncuentra: '¿El GPS no te encuentra?',
+    qrExplica: 'Pasa en lugares techados o con mala señal. Cada lugar tendría su código en un letrero.',
+    valeIgual: 'el sello vale igual',
+    qrSinLector: 'Este navegador no puede leer códigos QR con la cámara; en Chrome para Android sí.',
+    abrirCamara: 'Abrir la cámara',
+    camaraNo: 'No se pudo abrir la cámara. Revisa el permiso del navegador.',
+    simularEscaneo: 'Simular escaneo (demo)',
+    otraVezGps: 'Probar otra vez con GPS',
+    notaLetreros: 'Concepto: esos letreros todavía no existen en ningún lugar.',
+    codigoDesconocido: 'Ese código no es de Gorgona.',
+    codigoDesconocidoTexto: 'No coincide con ningún lugar del pasaporte.',
+    intentarOtraVez: 'Intentar otra vez',
     escanearQr: 'Escanear QR',
-    notaDemo: 'Demo: este botón no comprueba tu ubicación. Concepto: el QR de respaldo iría en un letrero en el sitio; hoy ese letrero no existe.',
+    notaDemo: 'Concepto: el QR de respaldo iría en un letrero en el sitio; hoy ese letrero no existe.',
     conseguidaEl: (f) => `La sellaste el ${f}.`,
     conFuentes: (f) => `Con fuentes · revisado ${f}`,
     porVerificar: 'Por verificar',
@@ -104,8 +153,57 @@ const TEXTOS = {
     porConseguir: 'Still to get',
     comoSellar: (r) => `Stamped by GPS within ${r} m of the site's point, or with its QR code.`,
     yaLlegue: "I'm here",
+    sellarAqui: 'Stamp here',
+    cerrar: 'Close',
+    buscandoGps: 'Finding GPS',
+    sinUbicacion: 'No location',
+    buscandote: 'Finding you…',
+    noTeUbicamos: "We can't find you.",
+    buscandoTexto: 'Asking your phone for its location. It is only used here, to measure distance: it is not stored or sent.',
+    textoSinUbicacion: (e) =>
+      e === 'denegado'
+        ? 'Location permission was denied. You can turn it on in the browser or stamp with the site QR code.'
+        : e === 'sin-gps'
+          ? 'This browser gives no location. You can stamp with the site QR code.'
+          : 'GPS did not answer. It happens indoors or with weak signal; the site QR code counts the same.',
+    usarQr: 'QR code',
+    elegirEnMapa: 'Pick on the map',
+    yaSellada: 'Already stamped',
+    codigoValido: 'Valid code',
+    a: (m) => `${m} away`,
+    tuEstampilla: 'Your stamp from',
+    codigoPara: 'Code scanned at',
+    llegaste: 'You made it to',
+    demoPara: 'Test stamp at',
+    vasASellar: 'To stamp',
+    selladaTitulo: 'Stamped.',
+    yaLaTienes: 'Already yours.',
+    yaEsTuya: (n, c) => `${n} is yours: ${c}.`,
+    desde: (c) => `You stamped it on ${c}.`,
+    faltanSerie: (k, s) => (k === 0 ? `You closed the ${s} series.` : `${k} more to close the ${s} series.`),
+    notaSelloDemo: 'Stamped in demo mode: your location was not checked.',
+    verla: 'See it',
+    mantener: 'Press and hold to stamp',
+    notaModoDemo: 'Demo mode: your location is not checked and the stamp is marked as demo.',
+    lejos: (r, d) => `You are ${d} away. The stamp opens within ${r} m of the site.`,
+    selloDemo: 'Stamp in demo',
+    selloPorCodigo: 'Stamp by code',
+    buscaLetrero: 'Find the sign<br>with the code.',
+    vistaCamara: 'Camera view',
+    gpsNoTeEncuentra: "GPS can't find you?",
+    qrExplica: 'It happens indoors or with weak signal. Each site would have its code on a sign.',
+    valeIgual: 'the stamp counts the same',
+    qrSinLector: "This browser can't read QR codes with the camera; Chrome on Android can.",
+    abrirCamara: 'Open the camera',
+    camaraNo: 'Could not open the camera. Check the browser permission.',
+    simularEscaneo: 'Simulate scan (demo)',
+    otraVezGps: 'Try GPS again',
+    notaLetreros: 'Concept: those signs do not exist anywhere yet.',
+    codigoDesconocido: 'That code is not from Gorgona.',
+    codigoDesconocidoTexto: 'It does not match any place in the passport.',
+    intentarOtraVez: 'Try again',
     escanearQr: 'Scan QR',
-    notaDemo: 'Demo: this button does not check your location. Concept: the backup QR would go on a sign at the site; that sign does not exist today.',
+    notaDemo: 'Concept: the backup QR would go on a sign at the site; that sign does not exist today.',
     conseguidaEl: (f) => `You stamped it on ${f}.`,
     conFuentes: (f) => `Sourced · checked ${f}`,
     porVerificar: 'Not verified yet',
@@ -446,10 +544,10 @@ function paginaLugar(p) {
     : `<span class="accion-estado">${T.porConseguir}</span>
        <span class="accion-como">${T.comoSellar(p.radio_m)}</span>
        <div class="accion-botones">
-         <button type="button" class="boton" id="ya-llegue">${T.yaLlegue}</button>
-         <button type="button" class="boton-qr" aria-label="${T.escanearQr}" id="qr">
+         <a class="boton" href="#/sellar/${esc(p.id)}">${T.sellarAqui}</a>
+         <a class="boton-qr" aria-label="${T.escanearQr}" href="#/qr/${esc(p.id)}">
            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></svg>
-         </button>
+         </a>
        </div>
        <span class="accion-nota">${T.notaDemo}</span>`;
 
@@ -568,9 +666,9 @@ function barraNavegacion(activa) {
     <nav class="nav" aria-label="Principal">
       ${puesto('mapa')}
       ${puesto('pasaporte')}
-      <button type="button" class="nav-sellar" aria-disabled="true" aria-label="${T.nav.sellar} · ${T.pronto}" title="${T.pronto}">
+      <a class="nav-sellar" href="#/sellar" aria-label="${T.nav.sellar}">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 3h8v5l-2 3h-4L8 8z"/><path d="M5 14h14v3H5z"/><path d="M7 20h10"/></svg>
-      </button>
+      </a>
       ${puesto('recuerdos')}
       ${puesto('perfil')}
     </nav>`;
@@ -736,13 +834,357 @@ function paginaMapa() {
 // ---------- Enrutado y eventos ----------
 const app = document.getElementById('app');
 
+// ---------- Sellar (GPS, con QR como respaldo) ----------
+const MANTENER_MS = 1200;
+const sello = { fase: 'idle', timer: null, watchId: null, geo: { estado: 'buscando' }, via: {}, demo: {} };
+
+/** Distancia en metros entre dos puntos (fórmula del haversine). */
+function distancia(a, b) {
+  const R = 6371000, rad = Math.PI / 180;
+  const dLat = (b.lat - a.lat) * rad, dLon = (b.lon - a.lon) * rad;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(dLon / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+const metros = (m) =>
+  m < 1000 ? `${Math.round(m)} m` : `${(m / 1000).toLocaleString(estado.lang === 'en' ? 'en' : 'es', { maximumFractionDigits: 1 })} km`;
+
+function vigilarUbicacion() {
+  if (sello.watchId !== null) return;
+  if (!('geolocation' in navigator)) {
+    sello.geo = { estado: 'sin-gps' };
+    return;
+  }
+  sello.geo = { estado: 'buscando' };
+  sello.watchId = navigator.geolocation.watchPosition(
+    (pos) => {
+      sello.geo = { estado: 'ok', lat: pos.coords.latitude, lon: pos.coords.longitude, precision: pos.coords.accuracy };
+      if (sello.fase !== 'press') pintar();
+    },
+    (err) => {
+      sello.geo = { estado: err.code === err.PERMISSION_DENIED ? 'denegado' : 'error' };
+      if (sello.fase !== 'press') pintar();
+    },
+    { enableHighAccuracy: true, maximumAge: 10000, timeout: 20000 }
+  );
+}
+function dejarDeVigilar() {
+  if (sello.watchId !== null) navigator.geolocation.clearWatch(sello.watchId);
+  sello.watchId = null;
+}
+
+/** La parada con coordenadas más cercana a la posición actual. */
+function paradaMasCercana() {
+  let mejor = null;
+  for (const p of PARADAS.values()) {
+    if (!p.coordenadas) continue;
+    const d = distancia(sello.geo, p.coordenadas);
+    if (!mejor || d < mejor.d) mejor = { p, d };
+  }
+  return mejor && mejor.p;
+}
+
+function fechaLocal(d = new Date()) {
+  return `${d.getFullYear()}-${dos(d.getMonth() + 1)}-${dos(d.getDate())}`;
+}
+
+function barraSello(pastilla, cerrar) {
+  const T = t();
+  return `
+    <div class="sello-barra">
+      <a class="sello-redondo" href="${cerrar}" aria-label="${T.cerrar}">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </a>
+      ${pastilla}
+      <span class="sello-redondo vacio" aria-hidden="true"></span>
+    </div>`;
+}
+
+function pastillaGps(texto, color) {
+  return `<span class="sello-gps" role="status"><span class="punto" style="background:${color}"></span>${texto}</span>`;
+}
+
+/** #/sellar sin parada: se busca la más cercana; si no hay ubicación, se ofrecen salidas. */
+function paginaSellarBuscar() {
+  const T = t();
+  vigilarUbicacion();
+  if (sello.geo.estado === 'ok') {
+    const p = paradaMasCercana();
+    if (p) {
+      location.replace(`#/sellar/${p.id}`);
+      return '';
+    }
+  }
+  const buscando = sello.geo.estado === 'buscando';
+  const prox = proximaParada();
+  const color = (prox ? prox.serie : SERIES[0]).presentacion.color;
+  return `
+    <div class="sello" style="--serie:${esc(color)}">
+      ${barraSello(pastillaGps(buscando ? T.buscandoGps : T.sinUbicacion, buscando ? '#FFD27A' : '#C9CACE'), '#/')}
+      <div class="sello-cabeza">
+        <h1>${buscando ? T.buscandote : T.noTeUbicamos}</h1>
+      </div>
+      <p class="sello-texto">${buscando ? T.buscandoTexto : T.textoSinUbicacion(sello.geo.estado)}</p>
+      <div class="sello-relleno"></div>
+      <div class="sello-acciones">
+        <a class="sello-boton claro" href="#/qr">${T.usarQr}</a>
+        <a class="sello-boton borde" href="#/mapa">${T.elegirEnMapa}</a>
+      </div>
+    </div>`;
+}
+
+function paginaSellar(p) {
+  const T = t();
+  const L = estado.lang;
+  const serie = SERIES.find((s) => s.id === p.serie);
+  const j = serie.paradas.indexOf(p.id);
+  const registro = estado.conseguidas[p.id];
+  const recien = sello.fase === 'done' && registro;
+  const via = sello.via[p.id]; // 'qr' si llegó con un código válido
+  const demo = sello.demo[p.id];
+  if (!via && !registro) vigilarUbicacion();
+
+  const g = sello.geo;
+  const d = g.estado === 'ok' && p.coordenadas ? distancia(g, p.coordenadas) : null;
+  const dentro = d !== null && d <= p.radio_m;
+  const puedeSellar = !registro && (dentro || via === 'qr' || demo);
+
+  let pastilla;
+  if (registro) pastilla = pastillaGps(T.yaSellada, '#B5E07F');
+  else if (via === 'qr') pastilla = pastillaGps(T.codigoValido, '#B5E07F');
+  else if (d !== null) pastilla = pastillaGps(`${T.a(metros(d))} · GPS`, dentro ? '#B5E07F' : '#FFD27A');
+  else if (g.estado === 'buscando') pastilla = pastillaGps(T.buscandoGps, '#FFD27A');
+  else pastilla = pastillaGps(T.sinUbicacion, '#C9CACE');
+
+  const kicker = registro ? T.tuEstampilla : via === 'qr' ? T.codigoPara : dentro ? T.llegaste : demo ? T.demoPara : T.vasASellar;
+  const nombre = p.nombre[L];
+  const cara = estampilla(p, dos(j + 1), true);
+  const fechaReg = registro ? registro.fecha : fechaLocal();
+  const sellado = registro
+    ? `${recien ? '<div class="sello-tinta" aria-hidden="true"></div>' : ''}${matasellosGrande(p.presentacion.matasellos, fechaReg, recien)}`
+    : '';
+
+  let pie;
+  if (registro) {
+    const faltan = serie.paradas.filter((id) => !estado.conseguidas[id]).length;
+    const cuando = registro.hora ? `${fecha(registro.fecha)}, ${registro.hora}` : fecha(registro.fecha);
+    pie = `
+      <div class="sello-final${recien ? ' sube' : ''}">
+        <p><strong>${recien ? T.selladaTitulo : T.yaLaTienes}</strong> ${recien ? T.yaEsTuya(nombre, cuando) : T.desde(cuando)} ${T.faltanSerie(faltan, serie.nombre[L])}</p>
+        ${registro.metodo === 'demo' ? `<p class="sello-nota">${T.notaSelloDemo}</p>` : ''}
+        <div class="sello-dos">
+          <a class="sello-boton claro" href="#/lugar/${esc(p.id)}">${T.verla}</a>
+          <a class="sello-boton borde" href="#/">${T.pasaporte}</a>
+        </div>
+      </div>`;
+  } else if (puedeSellar) {
+    pie = `
+      <div class="sello-mantener">
+        <button type="button" class="sello-tampon" id="tampon" aria-label="${T.mantener}" aria-describedby="tampon-ayuda">
+          <svg class="sello-anillo" viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r="54" fill="none" stroke="var(--serie)" stroke-opacity="0.15" stroke-width="6"/>
+            <circle class="anillo" cx="60" cy="60" r="54" fill="none" stroke="#5B3F8C" stroke-width="6" stroke-linecap="round" stroke-dasharray="339.3" stroke-dashoffset="339.3"/>
+          </svg>
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 3h8v5l-2 3h-4L8 8z"/><path d="M5 14h14v3H5z"/><path d="M7 20h10"/></svg>
+        </button>
+        <span class="mano sello-ayuda" id="tampon-ayuda">${T.mantener}</span>
+        ${demo && !dentro && via !== 'qr' ? `<p class="sello-nota">${T.notaModoDemo}</p>` : ''}
+      </div>`;
+  } else {
+    const explica =
+      d !== null ? T.lejos(p.radio_m, metros(d)) : g.estado === 'buscando' ? T.buscandoTexto : T.textoSinUbicacion(g.estado);
+    pie = `
+      <div class="sello-lejos">
+        <p>${explica}</p>
+        <div class="sello-dos">
+          <a class="sello-boton claro" href="#/qr/${esc(p.id)}">${T.usarQr}</a>
+          <button type="button" class="sello-boton borde" data-demo="${esc(p.id)}">${T.selloDemo}</button>
+        </div>
+      </div>`;
+  }
+
+  return `
+    <div class="sello" style="--serie:${esc(serie.presentacion.color)}">
+      ${barraSello(pastilla, `#/lugar/${esc(p.id)}`)}
+      <div class="sello-cabeza">
+        <span>${kicker}</span>
+        <h1 class="${nombre.length > 16 ? 'largo' : ''}">${esc(nombre)}.</h1>
+      </div>
+      <div class="sello-estampilla">
+        <div class="sello-cara ${recien ? 'golpe' : 'flota'}">${cara}</div>
+        ${sellado}
+      </div>
+      <div class="sello-relleno"></div>
+      ${pie}
+    </div>`;
+}
+
+function matasellosGrande(texto, iso, cae) {
+  const [a, m, d] = iso.split('-').map(Number);
+  const lugar = esc(texto.split('·')[0].trim().slice(0, 14));
+  const fechaTxt = `${dos(d)} ${MESES.es[m - 1].toUpperCase()} ${a}`;
+  return `
+    <svg class="sello-matasellos${cae ? ' cae' : ''}" viewBox="0 0 120 120" aria-hidden="true">
+      <defs>
+        <path id="ms-arriba" d="M 22,60 A 38,38 0 0 1 98,60"/>
+        <path id="ms-abajo" d="M 24,64 A 36,36 0 0 0 96,64"/>
+      </defs>
+      <circle cx="60" cy="60" r="56" fill="none" stroke="#5B3F8C" stroke-width="3.6"/>
+      <circle cx="60" cy="60" r="48" fill="none" stroke="#5B3F8C" stroke-width="1.5"/>
+      <text font-family="Bricolage Grotesque, sans-serif" font-size="11" font-weight="800" letter-spacing="1.6" fill="#5B3F8C"><textPath href="#ms-arriba" startOffset="50%" text-anchor="middle">${lugar}</textPath></text>
+      <text font-family="Bricolage Grotesque, sans-serif" font-size="10" font-weight="700" letter-spacing="3" fill="#5B3F8C"><textPath href="#ms-abajo" startOffset="50%" text-anchor="middle">PANAMÁ</textPath></text>
+      <rect x="8" y="50" width="104" height="20" fill="#FFFFFF" fill-opacity="0.85"/>
+      <line x1="8" y1="50" x2="112" y2="50" stroke="#5B3F8C" stroke-width="1.5"/>
+      <line x1="8" y1="70" x2="112" y2="70" stroke="#5B3F8C" stroke-width="1.5"/>
+      <text x="60" y="64.5" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-size="12.5" font-weight="800" fill="#5B3F8C">${fechaTxt}</text>
+    </svg>`;
+}
+
+function sellarAhora(id) {
+  const p = PARADAS.get(id);
+  if (!p || estado.conseguidas[id]) return;
+  const ahora = new Date();
+  const metodo = sello.via[id] === 'qr' ? 'qr' : sello.demo[id] && !(sello.geo.estado === 'ok' && p.coordenadas && distancia(sello.geo, p.coordenadas) <= p.radio_m) ? 'demo' : 'gps';
+  estado.conseguidas[id] = {
+    fecha: fechaLocal(ahora),
+    hora: `${dos(ahora.getHours())}:${dos(ahora.getMinutes())}`,
+    metodo
+  };
+  guardarEstado();
+  sello.fase = 'done';
+  dejarDeVigilar();
+  pintar();
+}
+
+// Mantener presionado: se manipula el DOM directo para no volver a pintar a mitad del gesto.
+app.addEventListener('pointerdown', (e) => {
+  const b = e.target.closest('#tampon');
+  if (!b) return;
+  try { b.setPointerCapture(e.pointerId); } catch {}
+  clearTimeout(sello.timer);
+  sello.fase = 'press';
+  app.querySelector('.sello').classList.add('presionando');
+  const id = location.hash.split('/')[2];
+  sello.timer = setTimeout(() => sellarAhora(id), MANTENER_MS);
+});
+const soltar = () => {
+  if (sello.fase !== 'press') return;
+  clearTimeout(sello.timer);
+  sello.fase = 'idle';
+  const s = app.querySelector('.sello');
+  if (s) s.classList.remove('presionando');
+};
+for (const ev of ['pointerup', 'pointercancel', 'pointerleave']) {
+  app.addEventListener(ev, (e) => { if (e.target.closest && e.target.closest('#tampon')) soltar(); });
+}
+// Teclado: Enter o espacio sellan directo (no se puede "mantener" con lector de pantalla de forma fiable).
+app.addEventListener('click', (e) => {
+  if (e.target.closest('#tampon') && e.detail === 0) sellarAhora(location.hash.split('/')[2]);
+});
+
+// ---------- QR de respaldo ----------
+const escaner = { stream: null, timer: null };
+
+function detenerCamara() {
+  clearInterval(escaner.timer);
+  escaner.timer = null;
+  if (escaner.stream) escaner.stream.getTracks().forEach((tr) => tr.stop());
+  escaner.stream = null;
+}
+
+const puedeLeerQr = () => 'BarcodeDetector' in window && !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia);
+
+async function abrirCamara() {
+  const T = t();
+  const aviso = app.querySelector('#qr-estado');
+  try {
+    escaner.stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' }, audio: false });
+    const video = app.querySelector('#qr-video');
+    video.srcObject = escaner.stream;
+    await video.play();
+    app.querySelector('.qr-marco').classList.add('activa');
+    const detector = new window.BarcodeDetector({ formats: ['qr_code'] });
+    escaner.timer = setInterval(async () => {
+      try {
+        const [c] = await detector.detect(video);
+        if (c) {
+          detenerCamara();
+          const valor = c.rawValue;
+          const k = valor.indexOf('#/codigo/');
+          location.hash = `#/codigo/${encodeURIComponent(k >= 0 ? decodeURIComponent(valor.slice(k + 9)) : valor)}`;
+        }
+      } catch {}
+    }, 350);
+  } catch {
+    if (aviso) aviso.textContent = T.camaraNo;
+  }
+}
+
+function paginaQr(p) {
+  const T = t();
+  const volver = p ? `#/sellar/${esc(p.id)}` : '#/sellar';
+  const demoCodigo = p ? p.presentacion.qr : (proximaParada() || {}).parada?.presentacion.qr;
+  return `
+    <div class="qr">
+      ${barraSello(`<span class="qr-titulo">${T.selloPorCodigo}</span>`, p ? `#/lugar/${esc(p.id)}` : '#/')}
+      <h1>${T.buscaLetrero}</h1>
+      <div class="qr-marco">
+        <video id="qr-video" playsinline muted aria-label="${T.vistaCamara}"></video>
+        <span class="esq a"></span><span class="esq b"></span><span class="esq c"></span><span class="esq d"></span>
+        <span class="barrido" aria-hidden="true"></span>
+      </div>
+      <div class="qr-hoja">
+        <p><strong>${T.gpsNoTeEncuentra}</strong> ${T.qrExplica}</p>
+        <p class="mano qr-mano">${T.valeIgual}</p>
+        <p class="qr-estado" id="qr-estado" role="status">${puedeLeerQr() ? '' : T.qrSinLector}</p>
+        ${puedeLeerQr() ? `<button type="button" class="sello-boton oscuro" id="abrir-camara">${T.abrirCamara}</button>` : ''}
+        ${demoCodigo ? `<a class="sello-boton ${puedeLeerQr() ? 'borde-oscuro' : 'oscuro'}" href="#/codigo/${encodeURIComponent(demoCodigo)}">${T.simularEscaneo}</a>` : ''}
+        <a class="sello-boton borde-oscuro" href="${volver}">${T.otraVezGps}</a>
+        <p class="sello-nota oscura">${T.notaLetreros}</p>
+      </div>
+    </div>`;
+}
+
+/** #/codigo/<código>: lo que abriría el QR de un letrero. */
+function resolverCodigo(codigo) {
+  const p = [...PARADAS.values()].find((x) => x.presentacion && x.presentacion.qr === codigo);
+  if (!p) {
+    const T = t();
+    return `
+      <div class="qr">
+        ${barraSello(`<span class="qr-titulo">${T.selloPorCodigo}</span>`, '#/')}
+        <h1>${T.codigoDesconocido}</h1>
+        <div class="qr-hoja"><p>${T.codigoDesconocidoTexto}</p><a class="sello-boton oscuro" href="#/qr">${T.intentarOtraVez}</a></div>
+      </div>`;
+  }
+  sello.via[p.id] = 'qr';
+  location.replace(`#/sellar/${p.id}`);
+  return '';
+}
+
+
+function pintarSello() {
+  const [, tipo, arg] = location.hash.split('/');
+  const p = arg ? PARADAS.get(arg) : null;
+  let html;
+  if (tipo === 'codigo') html = resolverCodigo(decodeURIComponent(arg || ''));
+  else if (tipo === 'qr') html = paginaQr(p);
+  else if (arg && !p) html = `<p class="bloque">${t().noEncontrado} <a href="#/">${t().pasaporte}</a></p>`;
+  else html = p ? paginaSellar(p) : paginaSellarBuscar();
+  if (html) app.innerHTML = html;
+  document.title = `${t().nav.sellar} · Gorgona`;
+}
+
 function pintar() {
   document.documentElement.lang = estado.lang;
+  if (!/^#\/sellar(\/|$)/.test(location.hash)) dejarDeVigilar();
+  if (!/^#\/qr(\/|$)/.test(location.hash)) detenerCamara();
   const ruta = location.hash.match(/^#\/lugar\/([a-z0-9-]+)$/);
   if (ruta) {
     const p = PARADAS.get(ruta[1]);
     app.innerHTML = p ? paginaLugar(p) : `<p class="bloque">${t().noEncontrado} <a href="#/">${t().pasaporte}</a></p>`;
     document.title = p ? `${p.nombre[estado.lang]} · Gorgona` : 'Gorgona';
+  } else if (/^#\/(sellar|qr|codigo)(\/|$)/.test(location.hash)) {
+    pintarSello();
   } else if (location.hash === '#/mapa') {
     app.innerHTML = paginaMapa();
     document.title = `${t().tuMapa} · Gorgona`;
@@ -766,15 +1208,17 @@ app.addEventListener('click', (e) => {
     pintar();
     return;
   }
-  if (e.target.closest('#ya-llegue')) {
-    const id = location.hash.split('/').pop();
-    estado.conseguidas[id] = { fecha: new Date().toISOString().slice(0, 10), metodo: 'demo' };
-    guardarEstado();
+  const demo = e.target.closest('[data-demo]');
+  if (demo) {
+    sello.demo[demo.dataset.demo] = true;
     pintar();
+    return;
   }
+  if (e.target.closest('#abrir-camara')) abrirCamara();
 });
 
 window.addEventListener('hashchange', () => {
+  sello.fase = 'idle';
   pintar();
   window.scrollTo(0, 0);
 });

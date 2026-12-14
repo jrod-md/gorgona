@@ -122,3 +122,9 @@ test('opción de transporte inválida', () => {
   falla(c, /al menos dónde subir o dónde bajar/);
   falla(c, /indicación necesita es y en/);
 });
+
+test('rechaza fechas imposibles', () => {
+  falla(contenido({ ultima_verificacion: '2026-02-31' }), /ultima_verificacion debe ser AAAA-MM-DD/);
+  falla(contenido({ fuentes: [{ titulo: 'F', url: 'https://example.org', consultado: '2026-04-31' }] }), /fecha de consulta/);
+  assert.deepEqual(validarContenido(contenido({ ultima_verificacion: '2028-02-29' })), []);
+});

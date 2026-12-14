@@ -22,7 +22,13 @@ const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
 const esTexto = (v) => typeof v === 'string' && v.trim().length > 0;
 const esBilingue = (v) => v && typeof v === 'object' && esTexto(v.es) && esTexto(v.en);
-const esFecha = (v) => typeof v === 'string' && FECHA.test(v) && !Number.isNaN(Date.parse(v));
+// Date.parse acepta días imposibles (2026-02-31 se vuelve 3 de marzo): se compara ida y vuelta.
+const esFecha = (v) => {
+  if (typeof v !== 'string' || !FECHA.test(v)) return false;
+  const [a, m, d] = v.split('-').map(Number);
+  const f = new Date(Date.UTC(a, m - 1, d));
+  return f.getUTCFullYear() === a && f.getUTCMonth() === m - 1 && f.getUTCDate() === d;
+};
 const esUrl = (v) => {
   if (!esTexto(v)) return false;
   try {
